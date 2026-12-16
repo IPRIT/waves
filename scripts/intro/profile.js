@@ -1,5 +1,4 @@
 import { Vector3 } from 'three';
-import { storm } from './storm';
 import { smooth,RAD } from '../../src/visuals/ocean/waveTrain';
 import { depthAt } from '../../src/visuals/ocean/section';
 import { BEACH_BY_ID as B } from '../../src/engine/beaches';
@@ -7,7 +6,7 @@ import { g,W,H,days,dec,time,shade,opacity,icon,text,logo,line,dot,mix,gate,mono
 
 const mint='#99ffea', blue='0,21,30',station=25;
 const eye=(x,y,z,az,pitch,fov)=>({x,y,z,yaw:az*RAD,pitch:pitch*RAD,fov});
-export function profile(t,{curves,manual}){
+export function profile(t,{curves}){
   let key,id,elapsed,pose,view='aerial',cursor=9;
   if(t<4.2){
     key='above';id='kata';
@@ -31,7 +30,13 @@ export function profile(t,{curves,manual}){
     const c=smooth(14,22,t);
     pose=()=>eye(-18+6*c,26-19*c,-18+7*c,94-13*c,56-37*c,60);
   }else if(t<26.2){
-    return {layers:[storm(4,t-21,manual,5.2)]};
+    id='karon';view='shore';key='edge';elapsed=t-18.92;
+    cursor=14;
+    const c=smooth(20,27,t);
+    pose=scene=>{
+      const w=scene.train;
+      return eye(9+2.6*c,w.tide+1.57-.39*c,scene.coast.shoreAt(10,w.line)+.8,62+10*c,10-5*c,55);
+    };
   }else{
     id='karon';key='out';elapsed=t-22;cursor=14;
     pose=()=>eye(40-(t-26)*6,37+(t-26)*3,-13,110+(t-26)*4,84,59);
@@ -86,7 +91,7 @@ export function profileTitles(t,{layers,cursor}){
       tag('09:00   /   ВОЛНЫ '+dec(f.p50M)+' М',82,223);
       segmented(['Ката','Карон'],smooth(9.14,9.73,t),80,281,577,100,43);
       labelIcon('box','Глубина в 25 м от берега',85,1398,46);
-      opacity(k,()=>text(id==='kata'?'Здесь дно пологое':'А здесь склон круче',80,1536,80,540));
+      opacity(k,()=>text(id==='kata'?'Ката в разрезе':'А вот Карон',80,1536,80,540));
     });
     opacity(k,()=>measure(world,k));
     return;
@@ -97,7 +102,6 @@ export function profileTitles(t,{layers,cursor}){
       shade(0,529,.66,blue);shade(H,764,.9,blue);
       tag('КАРОН   /   '+time(s.hour),83,224);
       text('Прогноз по часам',80,360,87,580);
-      opacity(gate(t,15.1,20.78),()=>text('Прилив меняет глубину',83,441,52,500));
       const up=f.tide.rateMPerHr>=0;
       labelIcon('waves','Волны',83,1154,41);
       number(77,1314,f.p50M,176);

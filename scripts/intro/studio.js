@@ -1,7 +1,6 @@
 import { ACESFilmicToneMapping, WebGLRenderer } from 'three';
 import { BeachScene } from '../../src/visuals/ocean/scene';
 import { lighting } from '../../src/visuals/ocean/sky';
-import { lineUp } from './storm';
 import { BEACH_BY_ID, computeBeachTimeline } from '../../src/engine/index';
 import { generatePhysicalFallback } from '../../src/data/liveApi';
 import { smooth,forecastSetup } from '../../src/visuals/ocean/waveTrain';
@@ -114,7 +113,6 @@ async function draw(s,sub,count){
     scene.clock.seconds=time;
     scene.clock.radians=time*scene.train.omega;
     scene.shortPhase=time*scene.train.omega*1.36;
-    lineUp(s,scene);
     // Warm up foam, backwash and the reflected scene at a fixed timestep.
     for(let i=0;i<warm;i++){
       if(s.pose)scene.pilot.update=()=>s.pose(scene);
@@ -148,9 +146,9 @@ window.shoot=async t=>{
   }
   if(seq.map)mapFrame(t,seq);
   for(const s of layers){
-    const count=s.storm&&samples>1?5:samples;
+    const count=s.detail&&samples>1?4:samples;
     await draw(s,0,count);
-    // Use fixed substeps, with extra samples for storm foam. Keep text
+    // Use fixed substeps, with extra samples for breaking waves. Keep text
     // crisp, and never interpolate between different shots or beaches.
     for(let sub=1;sub<count&&(!seq.map);sub++){
       const t2=t+sub/(fps*count);

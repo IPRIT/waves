@@ -1,0 +1,13 @@
+{
+  "uBranch":     { "file": "leaves.webp",                   "x": 0, "y": 0, "w": 2, "h": 2 },
+  "uSky":        { "file": "clouds.jpg",                    "x": 2, "y": 0, "w": 2, "h": 1 },
+  "uFoam":       { "file": "spindrift.jpg",                 "x": 2, "y": 1, "w": 1, "h": 1 },
+  "uLace":       { "file": "lace.webp",                     "x": 0, "y": 2, "w": 1, "h": 1 },
+  "uRipples":    { "file": "ripples.jpg",                   "x": 1, "y": 2, "w": 1, "h": 1 },
+  "uSurface":    { "file": "aerial_beach_01-Diffuse.jpg",    "x": 2, "y": 2, "w": 1, "h": 1 },
+  "uSandNormal": { "file": "aerial_beach_01-nor_gl.jpg",     "x": 0, "y": 3, "w": 1, "h": 1 },
+  "uFine":       { "file": "sand_03-Diffuse.jpg",           "x": 1, "y": 3, "w": 1, "h": 1 },
+  "uRock":       { "file": "coast_land_rocks_01-Diffuse.jpg","x": 2, "y": 3, "w": 1, "h": 1 },
+  "uRockNormal": { "file": "coast_land_rocks_01-nor_gl.jpg", "x": 3, "y": 3, "w": 1, "h": 1 },
+  "uBark":       { "file": "palm_tree_bark-Diffuse.jpg",     "x": 3, "y": 1, "w": 1, "h": 2 }
+}

@@ -1,6 +1,5 @@
 import { BEACH_BY_ID as B,haversineKm } from '../../src/engine/beaches';
 import { RAD,smooth } from '../../src/visuals/ocean/waveTrain';
-import { storm } from './storm';
 import { W,H,g,ink,logo,gate,mix,opacity,text,icon,shade,rect,dec,time,mono,number,line,days } from './graphics';
 
 const upper='nai-harn',lower='ya-nui';
@@ -8,14 +7,13 @@ const a=B[upper],b=B[lower];
 const gap=Math.round(haversineKm(a.lat,a.lon,b.lat,b.lon)*100)*10;
 const paper='#f4f4ed';
 const angle=(x,y,z,az,pitch,fov)=>({x,y,z,yaw:az*RAD,pitch:pitch*RAD,fov});
-export function pair(t,{curves,manual}){
-  if(t>=17.24&&t<21.66)return {layers:[storm(2,t-17.24,manual,4.42)]};
+export function pair(t,{curves}){
   const toLand=smooth(3.43,5.25,t);
-  const close=smooth(16.08,17.42,t);
-  const swap=smooth(20.52,21.66,t);
+  const close=smooth(15.91,16.91,t);
+  const swap=smooth(21.23,22.26,t);
   const settle=smooth(25.58,26.76,t);
   const band=94+(1-toLand)*32+settle*127;
-  const pad=mix(2,band,1-smooth(15.98,16.95,t)+smooth(25.95,26.72,t));
+  const pad=mix(2,band,1-smooth(15.92,16.63,t)+smooth(25.95,26.72,t));
   const cut=mix(mix(H/2,H+band,close),-band,swap);
   const center=mix(cut,H/2,settle);
   const h=8+3*smooth(4.79,6.6,t)+2*smooth(7.5,9.55,t);
@@ -73,13 +71,13 @@ export function pairTitles(t,s){
       });
     }
   });
-  const active=gate(t,21.66,25.59,.48);
+  const active=gate(t,22.13,25.59,.42);
   opacity(active,()=>{
     const row=s.layers.find(x=>x.id===lower)??s.layers[0];
     shade(H,900,.76);shade(0,495,.52);
     text('13:00',85,245,65,475);
     icon('box',718,222,47);text('3D-модель',762,238,42,520);
-    text(B[row.id].nameRu+' с берега',79,1309,81,550);
+    text(B[row.id].nameRu+'  ·  Вид с берега',79,1309,73,550);
     number(72,1506,row.f.p50M,207);
   });
   // The gutter is also the time control, kept shared by both beaches.

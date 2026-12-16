@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { type Uniforms } from './sky';
 import type { Coast } from './field';
-import { surgeRise } from './inundation';
+import { surgeRise, withdrawalLevel } from './inundation';
 import { bedElevation, clamp, localPhase, shoalingGroup, surfaceDisplacement, TAU, type WaveTrain } from './waveTrain';
 
 const cells=432;
@@ -106,17 +106,19 @@ export class Section {
     for(let j=0;j<=cells;j++){
       const s=span*(j/cells*4.-1.6);
       const z=-(s+train.line);
-      const floor=train.tsunami&&z>0?this.coast.groundAt(0,z):bedElevation(-z,train.slope,train.terrace);
+      const floor=train.tsunami?this.coast.groundAt(0,z):bedElevation(-z,train.slope,train.terrace);
       let top=train.tide+surfaceDisplacement(train,time,clock,0,s);
-      if(train.tsunami&&z> -110){
+      if(train.tsunami){
+        const distance=this.coast.sample(0,z);
+        top=withdrawalLevel(train,clock,distance,top);
         const {axis}=this.coast;
         const j=this.coast.cellIndex(z),n=axis.length;
         const k=j*n+((n-1)>>1);
         const path=this.u.uFloodPath.value.image.data;
         const a=THREE.DataUtils.fromHalfFloat(path[k]),b=THREE.DataUtils.fromHalfFloat(path[k+n]);
         const threshold=a+(b-a)*clamp((z-axis[j])/(axis[j+1]-axis[j]),0,1);
-        const rise=surgeRise(train,this.u.uSurgeHead.value,threshold,-this.coast.sample(0,z));
-        top=Math.max(top,train.tide+rise);
+        const rise=surgeRise(train,this.u.uSurgeHead.value,threshold,-distance);
+        if(rise>0)top=Math.max(top,train.tide+rise);
       }
       const i=6*j;
       this.vertices[i]=this.vertices[i+3]=0;
@@ -147,6 +149,8 @@ export class Section {
     }
     let used=0;
     for(let i=0;i<samples/2;i++){
+      // The wind-wave orbits would hover above the exposed seabed.
+      if(train.tsunami)break;
       const s=span*(.073+i*.098);
       const h=depthAt(train,s);
       const k=train.at(s,1);

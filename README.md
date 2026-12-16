@@ -29,3 +29,5 @@ npm run preview -- --base=/waves/ --port 4173
 ## Данные
 
 [Источники и ограничения](docs/sources.md) · [Проверки визуализации](docs/verification.md) · [Съёмка интро](scripts/intro/README.md)
+
+Для первого кадра браузер берёт уменьшенные текстуры из `public/surface/preview.webp`. После замены материалов обновите атлас командой `node scripts/surface-preview.mjs` с установленным Chromium. Полноразмерные текстуры подгружаются во время просмотра.

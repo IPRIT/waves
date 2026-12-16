@@ -484,7 +484,7 @@ export const SimulationSettingsPopover: React.FC<SimulationSettingsPopoverProps>
           <button onClick={()=>patchOverride({tideHeightM:station.refMaxM})}>Высокая вода</button>
         </div>
         {isExtreme&&<p className="mt-3 text-xs leading-relaxed text-white/75">{overrides.tsunami
-          ? 'Накат и отступление воды показаны в ускоренном времени. Границы затопления условны.'
+          ? 'В этом сценарии море сначала отступает, затем вода идёт на сушу. Время ускорено, границы затопления условны. Цунами может начаться и без отступления воды.'
           : 'Экстремальный сценарий показывает большой вал. Это не расчёт затопления при цунами.'}</p>}
         {feasible>curPeriod+.015&&<p className="mt-2 text-xs leading-relaxed text-amber-100">Для такой высоты период слишком короткий. В 3D он увеличен до {feasible.toFixed(1).replace('.',',')} с.</p>}
         {/* Reset to the current hour and real forecast. */}

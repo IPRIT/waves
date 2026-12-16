@@ -57,7 +57,7 @@ try {
       };
       window.phase=.02;
     });
-    for(const [key,phase] of [['1-dry',.02],['2-front',.246],['3-peak',.52],['4-drain',.96]]){
+    for(const [key,phase] of [['0-start',.75],['1-dry',.89],['1b-return',.974],['2-front',.246],['3-peak',.52],['4-drain',.747]]){
       await page.evaluate(p=>{window.phase=p;},phase);
       await page.waitForTimeout(480);
       const head=await page.evaluate(()=>window.ocean.u.uSurgeHead.value);

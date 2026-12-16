@@ -21,7 +21,7 @@ import { SunShadows } from './shadow';
 import { Shallows } from './shallows';
 import { Suspension } from './suspension';
 import { Swash } from './swash';
-import { floodTexture, surgeHead } from './inundation';
+import { floodTexture, surgeHead, withdrawalStart } from './inundation';
 import { angle, clamp, residualPhase, forecastSetup, RAD, smooth, TAU, WaveClock, WaveTrain, type WaveSetup } from './waveTrain';
 import { gridMesh, phaseTexture, waterMesh, waterDepth } from './water';
 
@@ -78,6 +78,7 @@ export class BeachScene {
   private setup:WaveSetup;
   private desired:WaveSetup;
   private water:ReturnType<typeof waterMesh>;
+  private ground:ReturnType<typeof landscape>;
   private swash: Swash;
   private sediment:Suspension;
   private flow?: Shallows;
@@ -115,8 +116,8 @@ export class BeachScene {
   get sectionMeter(){return this.section.measure;}
   get beach(){ return this.coast.beach; }
 
-  static async prepare(beach:BeachProfile) {
-    return Promise.all([loadCoast(beach),getSites(beach.id),getSurfaces(),localAtlas(beach),getVolume()] as const);
+  static async prepare(beach:BeachProfile,progressive=false) {
+    return Promise.all([loadCoast(beach),getSites(beach.id),getSurfaces(progressive),localAtlas(beach),getVolume()] as const);
   }
 
   /** Prepare the heavy static draws during the overlap. Keep the old pilot
@@ -173,6 +174,7 @@ export class BeachScene {
     this.setup=forecastSetup(beach,f);
     this.desired={...this.setup};
     this.train=new WaveTrain(this.setup);
+    if(this.train.tsunami)this.clock.radians=withdrawalStart-residualPhase(0);
     this.pilot=new Pilot(renderer.domElement,coast,this.train,mode,handlers.fly,handlers.exit,handlers.home);
     this.light=lighting(beach,f);
     const photo=new THREE.CanvasTexture(local.canvas);
@@ -201,6 +203,7 @@ export class BeachScene {
       uNai:beach.id==='nai-harn'?1:0,uTurbidity:cg.waterTurbidity01,uSand:new THREE.Color(cg.sandColorHex).convertLinearToSRGB(),
     };
     for (const [k,v] of Object.entries(vars))this.u[k]={value:v};
+    this.ground=stage?.ground??landscape(coast,this.u);
     this.syncTrain();
     this.shadow=new SunShadows(this.u,profile.isMobile);
     const grove=this.grove=stage?.grove??forest(coast,this.u,roads.clear,profile.isMobile,local);
@@ -231,9 +234,8 @@ export class BeachScene {
     // The sediment floor is sampled analytically along the refracted ray.
     // Only solid submerged objects need a second projection. Projecting
     // land here would make the foreground change colour at the viewport edge.
-    const ground=stage?.ground??landscape(coast,this.u);
     stone.group.traverse(o=>o.layers.enable(3));
-    this.scene.add(sky,ground);
+    this.scene.add(sky,this.ground);
     const [nx,nz]=dimensions(this.governor.getConfig());
     this.water=waterMesh(this.u,nx,nz);
     this.water.layers.set(2);
@@ -266,6 +268,7 @@ export class BeachScene {
       this.flood=undefined;
     }
     u.uTsunami.value=train.tsunami?1:0;
+    this.ground.geometry.setDrawRange(0,train.tsunami?Infinity:this.coast.geometry!.shoreCount);
     u.uPhase.value.needsUpdate=true;
     u.uH.value=train.height;
     u.uTide.value=train.tide;
@@ -299,8 +302,7 @@ export class BeachScene {
   forecastChanged(f:BeachHourForecast) {
     if(this.forecast===f)return;
     if(f.tsunami&&!this.forecast.tsunami){
-      // Start offshore even if the previous surf was already in mid-swash.
-      this.clock.radians=TAU*.79-residualPhase(this.clock.seconds);
+      this.clock.radians=withdrawalStart-residualPhase(this.clock.seconds);
     }
     this.forecast=f;
     this.swash.reset();this.sediment.reset();

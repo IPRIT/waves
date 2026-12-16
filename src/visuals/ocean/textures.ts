@@ -2,33 +2,47 @@ import * as THREE from 'three';
 import type { BeachProfile } from '../../types/waves';
 import { terrainDirectory } from './sectors';
 import { RAD } from './waveTrain';
-
-const surfaces = {
-  uFoam: 'spindrift',
-  uLace: 'lace.webp',
-  uBranch: 'leaves.webp',
-  uRipples: 'ripples',
-  uSky: 'clouds',
-  uSurface: 'aerial_beach_01-Diffuse',
-  uSandNormal: 'aerial_beach_01-nor_gl',
-  uFine: 'sand_03-Diffuse',
-  uRock: 'coast_land_rocks_01-Diffuse',
-  uRockNormal: 'coast_land_rocks_01-nor_gl',
-  uBark: 'palm_tree_bark-Diffuse',
-};
+import surfaces from './surfaces.json';
 
 let library: Promise<Record<string,THREE.Texture>> | undefined;
-export function getSurfaces() {
+export function getSurfaces(progressive=false) {
   if (library) return library;
-  const loader = new THREE.TextureLoader();
-  library = Promise.all(Object.entries(surfaces).map(async ([id,name])=>{
-    const texture=await loader.loadAsync(`${import.meta.env.BASE_URL}surface/${name}${name.includes('.')?'':'.jpg'}`);
+  library = loadSurfaces(progressive).catch(e=>{library=undefined;throw e;});
+  return library;
+}
+
+// The interactive viewer can start with one small atlas. A recording or
+// numeric test waits for every full-size texture before advancing its clock.
+async function loadSurfaces(progressive:boolean) {
+  const root=import.meta.env.BASE_URL+'surface/';
+  const loader=new THREE.ImageLoader();
+  const atlas=progressive?await loader.loadAsync(root+'preview.webp').catch(()=>null):null;
+  const pairs=await Promise.all(Object.entries(surfaces).map(async ([id,tile])=>{
+    const url=root+tile.file;
+    const texture=new THREE.Texture();
+    if(atlas){
+      const step=atlas.width/4;
+      const canvas=document.createElement('canvas');
+      canvas.width=tile.w*step;
+      canvas.height=tile.h*step;
+      canvas.getContext('2d')!.drawImage(atlas,tile.x*step,tile.y*step,canvas.width,canvas.height,
+        0,0,canvas.width,canvas.height);
+      texture.image=canvas;
+      // Changing dimensions requires fresh GPU storage. Keep the texture
+      // object itself so a sector switch cannot retain an obsolete uniform.
+      void loader.loadAsync(url).then(image=>{
+        texture.dispose();
+        texture.image=image;
+        texture.needsUpdate=true;
+      }).catch(()=>{ /* Keep the mip if this individual request failed. */ });
+    }else texture.image=await loader.loadAsync(url);
+    texture.needsUpdate=true;
     texture.wrapS=texture.wrapT=id==='uBranch'?THREE.ClampToEdgeWrapping:
       id==='uLace'?THREE.MirroredRepeatWrapping:THREE.RepeatWrapping;
     texture.anisotropy=id==='uSky' ? 1 : 4;
     return [id,texture] as const;
-  })).then(pairs=>Object.fromEntries(pairs)).catch(e=>{library=undefined;throw e;});
-  return library;
+  }));
+  return Object.fromEntries(pairs);
 }
 
 // Buildings, roads, turbines, optional paved areas and shared shore anchors.

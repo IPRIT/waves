@@ -9,75 +9,89 @@
   "rows": [
     {
       "beach": "nai-harn",
+      "ordinaryMinM": -1.182,
       "ordinaryMaxM": 20.736,
-      "tsunamiMaxM": 153.447,
-      "tsunamiMinM": -1.12
+      "tsunamiMinM": -98.3,
+      "tsunamiMaxM": 152.396
     },
     {
       "beach": "kata",
+      "ordinaryMinM": -0.885,
       "ordinaryMaxM": 22.617,
-      "tsunamiMaxM": 137.298,
-      "tsunamiMinM": -0.828
+      "tsunamiMinM": -116.5,
+      "tsunamiMaxM": 137.298
     },
     {
       "beach": "bang-tao",
+      "ordinaryMinM": -0.887,
       "ordinaryMaxM": 23.017,
-      "tsunamiMaxM": 183.039,
-      "tsunamiMinM": -0.879
+      "tsunamiMinM": -99.6,
+      "tsunamiMaxM": 182.488
     },
     {
       "beach": "karon",
+      "ordinaryMinM": -1.108,
       "ordinaryMaxM": 22.8,
-      "tsunamiMaxM": 158.1,
-      "tsunamiMinM": -1.054
+      "tsunamiMinM": -54,
+      "tsunamiMaxM": 158.1
     },
     {
       "beach": "kata-noi",
-      "ordinaryMaxM": 23.067,
-      "tsunamiMaxM": 100.202,
-      "tsunamiMinM": -0.879
+      "ordinaryMinM": -0.888,
+      "ordinaryMaxM": 23.017,
+      "tsunamiMinM": -96.4,
+      "tsunamiMaxM": 99.501
     },
     {
       "beach": "patong",
+      "ordinaryMinM": -0.886,
       "ordinaryMaxM": 22.617,
-      "tsunamiMaxM": 171.242,
-      "tsunamiMinM": -0.828
+      "tsunamiMinM": -114.5,
+      "tsunamiMaxM": 171.091
     },
     {
       "beach": "kamala",
-      "ordinaryMaxM": 22.667,
-      "tsunamiMaxM": 173.342,
-      "tsunamiMinM": -0.828
+      "ordinaryMinM": -0.886,
+      "ordinaryMaxM": 22.617,
+      "tsunamiMinM": -112.4,
+      "tsunamiMaxM": 173.19
     },
     {
       "beach": "surin",
+      "ordinaryMinM": -1.126,
       "ordinaryMaxM": 24.129,
-      "tsunamiMaxM": 135.447,
-      "tsunamiMinM": -1.115
+      "tsunamiMinM": -46.2,
+      "tsunamiMaxM": 135.697
     },
     {
       "beach": "mai-khao",
-      "ordinaryMaxM": 23.468,
-      "tsunamiMaxM": 168.489,
-      "tsunamiMinM": -1.058
+      "ordinaryMinM": -1.118,
+      "ordinaryMaxM": 23.418,
+      "tsunamiMinM": -49.8,
+      "tsunamiMaxM": 168.589
     },
     {
       "beach": "nai-yang",
+      "ordinaryMinM": -0.885,
       "ordinaryMaxM": 22.417,
-      "tsunamiMaxM": 180.74,
-      "tsunamiMinM": -0.828
+      "tsunamiMinM": -118.4,
+      "tsunamiMaxM": 180.589
     },
     {
       "beach": "kalim",
-      "ordinaryMaxM": 26.666,
-      "tsunamiMaxM": 102.802,
-      "tsunamiMinM": -1.753
+      "ordinaryMinM": -1.756,
+      "ordinaryMaxM": 26.617,
+      "tsunamiMinM": -94.8,
+      "tsunamiMaxM": 102.501
     },
     {
       "beach": "ya-nui",
-      "ordinaryMaxM": 22.967,
-      "tsunamiMaxM": 203.694,
-      "tsunamiMinM": -0.879
+      "ordinaryMinM": -0.888,
+      "ordinaryMaxM": 22.917,
+      "tsunamiMinM": -88.2,
+      "tsunamiMaxM": 203.494
     }
-  ]
+  ],
+  "domainOffshoreM": 220,
+  "stepM": 0.1
 }

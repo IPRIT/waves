@@ -304,6 +304,7 @@ function blur(src: Float32Array, passes: number) {
 }
 
 export interface PackedGround{
+  shoreCount:number;
   field:Float32Array;
   position:Float32Array;
   normal:Float32Array;

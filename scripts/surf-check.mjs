@@ -43,8 +43,10 @@ const {outputFiles}=await build({
       const [coast,sites,tex,local,volume]=await BeachScene.prepare(beach);
       // Include the full backwash and the tall-wave stress cases. Stop at
       // the first sustained dry interval so lakes cannot count as run-up.
-      const step=.05;
-      const first=-30;
+      // Include the offshore trough as well as the inland flood. A 10 cm
+      // interval keeps the longer transect under an 8192 px texture limit.
+      const step=tsunami?.1:.05;
+      const first=tsunami?-220:-30;
       const lastDistance=tsunami?340:125;
       const width=2+Math.round((lastDistance-first)/step);
       const buffer=new Float32Array(width*4);
@@ -132,7 +134,7 @@ const {outputFiles}=await build({
           return {metresFromShore:m,medianRangeM:round(waves[Math.floor(waves.length/2)]??0),peakRangeM:round(waves.at(-1)??0)};
         });
         // Measure the moving water edge, including the resolved sheet. A
-        // four-frame offset filters aliasing at the 5 cm sampling interval.
+        // four-frame offset filters aliasing at the spatial sampling interval.
         const speeds=[];
         for(let i=4;i<uprush.length;i++){
           const speed=(uprush[i]-uprush[i-4])/.2;

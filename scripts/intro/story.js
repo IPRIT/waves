@@ -3,7 +3,6 @@ import { fly } from './orbit';
 import { pair } from './pair';
 import { day } from './day';
 import { profile } from './profile';
-import { storm } from './storm';
 
 const nai='nai-harn',yanui='ya-nui';
 const mix=(a,b,t)=>a+(b-a)*t;
@@ -25,7 +24,7 @@ export function story(t,opts){
   if(film==='pair')return pair(t,opts);
   if(film==='day')return day(t,opts);
   if(film==='profile')return profile(t,opts);
-  if(film!=='intro')throw Error('Unknown film: '+film);
+  if(film!=='intro'&&film!=='post')throw Error('Unknown film: '+film);
   if(t<5.2){
     const c=t/5.2;
     return single({...view(nai,'crest',curves[nai][13],5.58+.734*t,scene=>{
@@ -53,7 +52,13 @@ export function story(t,opts){
     b.clip=[0,cut,W,H-cut];b.shift=cut*.5;
     return {layers:[a,b],cut};
   }
-  if(t<26.0)return single(storm(0,t-21.5,manual,4.5));
+  if(t<26.0){
+    const c=smooth(21.3,26.8,t);
+    return single({...view(nai,'shore',curves[nai][13],3.72+(t-21.5)*.81,scene=>{
+      const {tide,line}=scene.train;
+      return camera(31-2*c,tide+1.79-.38*c,scene.coast.shoreAt(30,line)+2.1,-74+10*c,13-5*c,58);
+    },'shore'),hour:13,speed:.81,detail:true});
+  }
   const c=t-26;
   return single(view(nai,'dusk',manual(nai,18.05,.47,1.9,15),4+c,scene=>{
     const {tide,line}=scene.train;

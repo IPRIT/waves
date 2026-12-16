@@ -3,7 +3,8 @@ import { gunzipSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
 import { BEACH_BY_ID } from '../beaches';
 import { Coast } from '../../visuals/ocean/field';
-import { inlandThresholds, surgeHead, surgeRise } from '../../visuals/ocean/inundation';
+import { inlandThresholds, surgeHead, surgeRise, withdrawal, withdrawalLevel, withdrawalStart } from '../../visuals/ocean/inundation';
+import { packGround } from '../../visuals/ocean/ground';
 import { gradeRoads } from '../../visuals/ocean/roadProfile';
 import { TAU, WaveTrain } from '../../visuals/ocean/waveTrain';
 
@@ -12,6 +13,36 @@ const tsunami=new WaveTrain({...options,tsunami:true});
 const peak=surgeHead(tsunami,TAU*.48);
 
 describe('Tsunami visual preset',()=>{
+  it('exposes the shelf before inundation and refills it from offshore',()=>{
+    const at=(phase:number)=>(phase-.048)*TAU;
+    const ordinary=new WaveTrain(options);
+    const level=options.tide+1;
+    expect(withdrawalLevel(ordinary,at(.89),50,level)).toBe(level);
+    expect(withdrawal(tsunami,withdrawalStart,0)).toBe(0);
+    expect(surgeHead(tsunami,withdrawalStart)).toBe(0);
+    expect(withdrawalLevel(tsunami,at(.89),50,level)).toBeLessThan(-4);
+    expect(withdrawal(tsunami,at(.89),-60)).toBe(0);
+    expect(withdrawal(tsunami,at(.89),200)).toBe(0);
+    expect(withdrawal(tsunami,at(.974),80)).toBeLessThan(withdrawal(tsunami,at(.974),0));
+    for(let i=-1000;i<=1000;i++){
+      const clock=TAU*i/1000;
+      const dip=withdrawal(tsunami,clock,0);
+      expect(dip).toBeCloseTo(withdrawal(tsunami,clock+TAU,0),8);
+      expect(dip*surgeHead(tsunami,clock)).toBe(0);
+    }
+  });
+
+  it('keeps the extended seabed in a separate draw range',()=>{
+    const bytes=Uint8Array.from(gunzipSync(readFileSync('public/phuket/nai-harn.bin'))).buffer;
+    const coast=new Coast(BEACH_BY_ID['nai-harn'],bytes);
+    const {index,shoreCount}=packGround(coast);
+    expect(shoreCount).toBeGreaterThan(0);
+    expect(index.length).toBeGreaterThan(shoreCount);
+    expect(shoreCount%6).toBe(0);
+    const shelf=index.subarray(shoreCount);
+    expect(shelf.every(i=>coast.data[4*i]>95)).toBe(true);
+    expect(shelf.some(i=>coast.data[4*i]>=180)).toBe(true);
+  });
   it('only adds an inland bore on explicit selection and drains it before the next crest',()=>{
     const ordinary=new WaveTrain(options);
     const cycle=Array.from({length:200},(_,i)=>surgeHead(tsunami,i*TAU/200));

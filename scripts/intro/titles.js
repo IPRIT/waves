@@ -3,7 +3,7 @@ import { makeGlobe, sphere, flyTitles } from './orbit';
 import { pairTitles } from './pair';
 import { dayTitles } from './day';
 import { profileTitles } from './profile';
-import { stormTitles } from './storm';
+import { factorTitles } from './factors';
 import { smooth } from '../../src/visuals/ocean/waveTrain';
 import { getWaveHeightColor } from '../../src/visuals/mapWaveOverlay';
 import { configure,g,W,H,days,dec,time,ink,logo,gate,mix,opacity,icon,shade,text,font,rect,mist,
@@ -18,7 +18,7 @@ export async function prepareGraphics(opts){
   configure({...opts,width:opts.W,height:opts.H});
   film=opts.film;
   if(film==='orbit')return makeGlobe(bitmap);
-  if(film!=='intro')return;
+  if(film!=='intro'&&film!=='post')return;
   const keys=['kata-noi-region',nai];
   images=Object.fromEntries(await Promise.all(keys.map(async key=>[key,await bitmap('/atlas/'+key+'.webp')])));
 }
@@ -67,6 +67,7 @@ export function mapFrame(t){
   });
 }
 function introTitles(t,seq){
+  const post=film==='post';
   if(t<5.2){
     shade(H,840,.74);
     shade(0,550,.36);
@@ -78,10 +79,14 @@ function introTitles(t,seq){
     opacity(first,()=>{
       labelIcon('waves','В прогнозе',85,1159,54);
       number(73,1388,days[nai][13].raw.waveHeightM,247);
-      text('Это много?',84,1519,88,555);
+      if(!post)text('Это много?',84,1519,88,555);
     },0,17*(1-smooth(0,.7,t))-54*(1-first));
     const q=gate(t,2.26,5.19,.33);
     opacity(q,()=>{
+      if(post){
+        text('А у берега?',78,1375,116,555,'white','left',-.055);
+        return;
+      }
       text('Можно поплавать?',78,1333,96,545,'white','left',-.048);
       opacity(smooth(3.21,3.58,t),()=>text('А посёрфить?',78,1451,96,545,'white','left',-.048));
     },0,(1-q)*39);
@@ -91,7 +96,7 @@ function introTitles(t,seq){
     opacity(1-smooth(7.69,8.02,t),()=>{
       shade(0,522,.75);shade(H,1480,.55);
       labelIcon('map','Пхукет, Таиланд  ·  09:00',80,240,44);
-      text('Просто посмотрите',75,372,91,570,'#fff','left',-.049);
+      text(post?'Выберите пляж':'Просто посмотрите',75,372,91,570,'#fff','left',-.049);
     });
     return;
   }
@@ -102,8 +107,7 @@ function introTitles(t,seq){
       shade(0,655,.64);
       location('Най Харн');
       segmented(['3D','Карта','Сплит'],0,500,174,496,89,35);
-      opacity(gate(t,9.48,13.07),()=>text('Выберите пляж и час',80,393,78,560));
-      opacity(gate(t,13.06,16.76),()=>text('Прилив меняет глубину',80,393,75,560));
+      text(post?'Выберите время':'Выберите пляж и час',80,393,78,560);
     },0,-16*(1-a));
     const k=gate(t,10.38,16.71,.56);
     opacity(k,()=>{
@@ -142,16 +146,35 @@ function introTitles(t,seq){
     });
     return;
   }
+  if(post&&t<26){
+    const a=gate(t,21.5,26,.42);
+    opacity(a,()=>{
+      shade(0,546,.60);
+      shade(H,941,.79);
+      location('Най Харн');
+      labelIcon('box','3D-модель',704,238,41);
+      text('Вид с берега',74,1354,102,590,'white','left',-.054);
+      segmented(['Дрон','Берег','Полёт','Разрез'],smooth(21.54,22.26,t),76,1427,881,105,41);
+    },0,16*(1-a));
+    return;
+  }
   const a=smooth(26,26.64,t);
   opacity(a,()=>{
     shade(H,760,.79);
     logo(W/2,1245,116);
+    if(post){
+      text('Прогноз волн на пляжах',W/2,1386,53,480,'white','center');
+      text('Таиланда и Бали',W/2,1450,53,480,'white','center');
+      text('iprit.github.io/waves',W/2,1550,45,560,'#c7fff2','center');
+      return;
+    }
     text('Посмотрите на волны',W/2,1391,63,505,'white','center');
     text('до поездки на пляж',W/2,1469,63,505,'white','center');
   },0,32*(1-a));
 }
 export function captions(t,seq){
-  if(seq.layers?.[0]?.storm)return stormTitles(t,seq.layers[0],film);
+  if(film==='post')return introTitles(t,seq);
+  if(factorTitles(t,seq,film))return;
   if(film==='orbit')return flyTitles(t,seq);
   if(film==='pair')return pairTitles(t,seq);
   if(film==='day')return dayTitles(t,seq);

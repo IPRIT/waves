@@ -48,7 +48,7 @@ export function OceanCanvas3D(props:OceanCanvas3DProps) {
       const ticket=++serial;
       pending=true;
       const frame=sector?coastalProfile(sector,source):source;
-      void BeachScene.prepare(frame).then(async ([coast,sites,textures,local,volume])=>{
+      void BeachScene.prepare(frame,true).then(async ([coast,sites,textures,local,volume])=>{
         if(ticket!==serial||lost)return;
         const p=live.current;
         const previous=scene.current;

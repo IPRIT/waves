@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import type { Coast } from './field';
+import { shelfLimit } from './ground';
 import { smooth, TAU, type WaveTrain } from './waveTrain';
 
 // This is a compressed illustration for one manual preset, never a forecast.
@@ -52,14 +53,36 @@ export function floodTexture(coast:Coast){
   return map;
 }
 
-// Start the bore just before crest arrival. Let it keep filling the beach
-// after the offshore crest has passed, then drain without a phase-wrap jump.
+// One illustrative trough-first arrival. Use the same sea clock when
+// switching cameras and advancing the wet-sand history. The initial dip
+// spans the inner shelf, then the offshore side refills first.
+const shift=.048;
+const taperEnd=shelfLimit-12;
+const dropRatio=.34;
+export const withdrawalStart=(.75-shift)*TAU;
+
+export function withdrawal(train:WaveTrain,clock:number,d:number){
+  if(!train.tsunami||d>=taperEnd)return 0;
+  const c=clock/TAU+shift-.7;
+  const p=.7+c-Math.floor(c);
+  const advance=Math.min(134,Math.max(0,d-train.line))*.00086;
+  const trough=smooth(.755,.886,p)*(1-smooth(.974,1.034,p+advance));
+  return trough*smooth(-18,-1,d-train.line)*(1-smooth(92,taperEnd,d));
+}
+
+export function withdrawalLevel(train:WaveTrain,clock:number,d:number,level:number){
+  const dip=withdrawal(train,clock,d);
+  return level+(train.tide-level)*smooth(0,.24,dip)-train.height*dropRatio*dip;
+}
+
+// The return front crosses the ordinary waterline after the dip. Leave
+// time for the previous inundation to drain before another withdrawal.
 export function surgeHead(train:WaveTrain,clock:number) {
   if(!train.tsunami)return 0;
-  const p=clock/TAU+.048;
+  const p=clock/TAU+shift;
   const phase=p-Math.floor(p);
-  const up=smooth(0,.48,phase);
-  const down=1-smooth(.56,.975,phase);
+  const up=smooth(.034,.458,phase);
+  const down=1-smooth(.505,.75,phase);
   return Math.max(0,train.height*.94+train.tide)*up*down;
 }
 
@@ -73,6 +96,17 @@ export function surgeRise(train:WaveTrain,head:number,threshold:number,inland:nu
 export const inundation=/* glsl */ `
 uniform sampler2D uFloodPath;
 uniform float uSurgeHead;
+// Match withdrawal() above. The sea surface intersects the actual
+// terrain; a steep headland therefore exposes less ground than a flat bay.
+float withdrawal(float d){
+  float phase=.7+fract(uClock/TAU+${shift}-.7);
+  float advance=clamp(d-uLine,.0,134.)*.00086;
+  float trough=smoothstep(.755,.886,phase)*(1.-smoothstep(.974,1.034,phase+advance));
+  return trough*smoothstep(-18.,-1.,d-uLine)*(1.-smoothstep(92.,${taperEnd}.,d));
+}
+float withdrawalLevel(float dip,float level){
+  return mix(level,uTide,smoothstep(.0,.24,dip))-uH*${dropRatio}*dip;
+}
 vec3 inlandBore(vec2 p,float d,vec2 uv){
   if(uSurgeHead<=0.||d>=110.)return vec3(0.);
   float threshold=texture2D(uFloodPath,uv).r;

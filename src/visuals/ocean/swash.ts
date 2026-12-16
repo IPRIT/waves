@@ -49,9 +49,12 @@ ${flow}
           float pulse=cos(t-.13);
           float surge=inlandBore(p,d+uLine,uv).x;
           float rise=surge>.0?max(run*uFace,surge):run*uFace;
+          float dip=uTsunami>.5?withdrawal(d+uLine)*(1.-smoothstep(.05,.4,texture2D(uTerrain,uv).a)):0.;
+          if(dip>.0)rise=withdrawalLevel(dip,uTide+rise)-uTide;
           float distance=(uTide+rise-texture2D(uTerrain,uv).y)/max(.03,uFace);
           vec4 resolved=texture2D(uFlow,flowUV(p));
           float blend=flowAmount(p,max(.0,uTide-texture2D(uTerrain,uv).y));
+          blend*=1.-smoothstep(.0,.24,dip);
           float wet=max(smoothstep(-.14,.32,distance),smoothstep(.002,.06,resolved.r)*blend);
           vec3 breakup=texture2D(uFoam,p*.081).rgb;
           float returnSpeed=(.63+.8*breakup.r+.42*breakup.b)*(1.-wet);

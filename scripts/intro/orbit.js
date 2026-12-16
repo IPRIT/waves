@@ -1,7 +1,6 @@
 import * as THREE from 'three';
 import { BEACH_BY_ID as B } from '../../src/engine/beaches';
 import { smooth,RAD } from '../../src/visuals/ocean/waveTrain';
-import { storm } from './storm';
 import { g,W,H,days,scale,mix,gate,opacity,dot,text,icon,logo,dec,time,shade,font,rect,mist,ink,number,mono } from './graphics';
 
 const R=6378137, target=B.kata;
@@ -118,11 +117,10 @@ function point(t,b){
   const k=1.5*H/(1+h/R-z);
   return [W/2+x*k,H*(.5-shift)-y*k];
 }
-export function fly(t,{curves,manual}){
+export function fly(t,{curves}){
   if(t<13)return {map:true};
-  if(t>=22.5&&t<27.02)return {layers:[storm(1,t-22.5,manual,4.52)]};
   const u=smooth(12.27,20.56,t);
-  const descend=smooth(18.15,23.72,t);
+  const descend=smooth(18.15,26.7,t);
   const altitude=orbit(t).h*Math.pow(17/1520,u)*Math.pow(1.8/17,descend);
   const angle=mix(108,96,u)-14*descend;
   const pitch=mix(90,27,u)-20*descend;
@@ -145,7 +143,7 @@ export function flyTitles(t,s){
     opacity(1-smooth(3.24,4.04,t),()=>{
       shade(H,1065,.85,'2,9,19');
       text('Брать доску?',540,1477,111,510,'#fff','center',-.054);
-      text('Прогноз волн в Таиланде',540,1568,48,485,'#e1f3ff','center');
+      text('В прогнозе '+dec(days.kata[9].p50M)+' м  ·  Таиланд',540,1568,48,485,'#e1f3ff','center');
     });
     opacity(gate(t,4.2,7.69,.55),()=>{
       shade(H,907,.74);

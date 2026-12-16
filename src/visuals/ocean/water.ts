@@ -301,7 +301,13 @@ void surfaceAt(vec2 p){
     xz=mix(xz,p,sheltered);
   }
   vBore=vec2(0.);
-  if(uTsunami>.5 && d<110.){
+  if(uTsunami>.5){
+    float dip=withdrawal(d)*(1.-smoothstep(.05,.4,bed.w));
+    float quiet=smoothstep(.0,.24,dip);
+    waveY=withdrawalLevel(dip,waveY);
+    xz=mix(xz,p,quiet);
+    dh*=1.-quiet;
+    energy*=1.-quiet;
     vec3 surge=inlandBore(p,d,uv);
     // Continue the moving head over exposed ground. Behind a ridge only
     // the connected flood can raise the surface, even in a low basin.
