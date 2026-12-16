@@ -1,0 +1,83 @@
+{
+  "heightM": 15,
+  "periodS": 22,
+  "windKmh": 68,
+  "tideAboveMeanM": 0.565,
+  "sampleDurationSec": 60,
+  "sampleRateHz": 20,
+  "domainInlandM": 340,
+  "rows": [
+    {
+      "beach": "nai-harn",
+      "ordinaryMaxM": 20.736,
+      "tsunamiMaxM": 153.447,
+      "tsunamiMinM": -1.12
+    },
+    {
+      "beach": "kata",
+      "ordinaryMaxM": 22.617,
+      "tsunamiMaxM": 137.298,
+      "tsunamiMinM": -0.828
+    },
+    {
+      "beach": "bang-tao",
+      "ordinaryMaxM": 23.017,
+      "tsunamiMaxM": 183.039,
+      "tsunamiMinM": -0.879
+    },
+    {
+      "beach": "karon",
+      "ordinaryMaxM": 22.8,
+      "tsunamiMaxM": 158.1,
+      "tsunamiMinM": -1.054
+    },
+    {
+      "beach": "kata-noi",
+      "ordinaryMaxM": 23.067,
+      "tsunamiMaxM": 100.202,
+      "tsunamiMinM": -0.879
+    },
+    {
+      "beach": "patong",
+      "ordinaryMaxM": 22.617,
+      "tsunamiMaxM": 171.242,
+      "tsunamiMinM": -0.828
+    },
+    {
+      "beach": "kamala",
+      "ordinaryMaxM": 22.667,
+      "tsunamiMaxM": 173.342,
+      "tsunamiMinM": -0.828
+    },
+    {
+      "beach": "surin",
+      "ordinaryMaxM": 24.129,
+      "tsunamiMaxM": 135.447,
+      "tsunamiMinM": -1.115
+    },
+    {
+      "beach": "mai-khao",
+      "ordinaryMaxM": 23.468,
+      "tsunamiMaxM": 168.489,
+      "tsunamiMinM": -1.058
+    },
+    {
+      "beach": "nai-yang",
+      "ordinaryMaxM": 22.417,
+      "tsunamiMaxM": 180.74,
+      "tsunamiMinM": -0.828
+    },
+    {
+      "beach": "kalim",
+      "ordinaryMaxM": 26.666,
+      "tsunamiMaxM": 102.802,
+      "tsunamiMinM": -1.753
+    },
+    {
+      "beach": "ya-nui",
+      "ordinaryMaxM": 22.967,
+      "tsunamiMaxM": 203.694,
+      "tsunamiMinM": -0.879
+    }
+  ]
+}

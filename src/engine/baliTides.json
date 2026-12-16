@@ -1,0 +1,198 @@
+{
+  "bali_west": {
+    "id": "bali_west",
+    "code": "bali_west",
+    "nameRu": "Бали, запад",
+    "regime": "semidiurnal",
+    "meanLevelM": 1.6,
+    "refMinM": 0.21,
+    "refMaxM": 2.99,
+    "seasonal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.69238,
+        "phaseLagDeg": 33.4433
+      },
+      "S2": {
+        "amplitudeM": 0.37568,
+        "phaseLagDeg": 84.9432
+      },
+      "N2": {
+        "amplitudeM": 0.11699,
+        "phaseLagDeg": 14.5456
+      },
+      "K2": {
+        "amplitudeM": 0.0952,
+        "phaseLagDeg": 88.0056
+      },
+      "K1": {
+        "amplitudeM": 0.233,
+        "phaseLagDeg": 157.4872
+      },
+      "O1": {
+        "amplitudeM": 0.14085,
+        "phaseLagDeg": 152.6058
+      },
+      "P1": {
+        "amplitudeM": 0.07785,
+        "phaseLagDeg": 164.6477
+      },
+      "Q1": {
+        "amplitudeM": 0.03082,
+        "phaseLagDeg": 153.1708
+      }
+    }
+  },
+  "bali_east": {
+    "id": "bali_east",
+    "code": "bali_east",
+    "nameRu": "Бали, восток",
+    "regime": "semidiurnal",
+    "meanLevelM": 1.41,
+    "refMinM": 0.21,
+    "refMaxM": 2.68,
+    "seasonal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.56868,
+        "phaseLagDeg": 41.8341
+      },
+      "S2": {
+        "amplitudeM": 0.31278,
+        "phaseLagDeg": 87.0614
+      },
+      "N2": {
+        "amplitudeM": 0.08815,
+        "phaseLagDeg": 26.467
+      },
+      "K2": {
+        "amplitudeM": 0.07724,
+        "phaseLagDeg": 88.1972
+      },
+      "K1": {
+        "amplitudeM": 0.26163,
+        "phaseLagDeg": 166.002
+      },
+      "O1": {
+        "amplitudeM": 0.16773,
+        "phaseLagDeg": 156.4495
+      },
+      "P1": {
+        "amplitudeM": 0.08719,
+        "phaseLagDeg": 172.9103
+      },
+      "Q1": {
+        "amplitudeM": 0.03572,
+        "phaseLagDeg": 156.4764
+      }
+    }
+  },
+  "bali_south": {
+    "id": "bali_south",
+    "code": "bali_south",
+    "nameRu": "Бали, юг",
+    "regime": "semidiurnal",
+    "meanLevelM": 1.6,
+    "refMinM": 0.32,
+    "refMaxM": 2.93,
+    "seasonal": [
+      0.081895,
+      0.070736,
+      0.045818,
+      -0.043554
+    ],
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.64516,
+        "phaseLagDeg": 51.7622
+      },
+      "S2": {
+        "amplitudeM": 0.36773,
+        "phaseLagDeg": 106.4294
+      },
+      "N2": {
+        "amplitudeM": 0.11526,
+        "phaseLagDeg": 26.1061
+      },
+      "K2": {
+        "amplitudeM": 0.10472,
+        "phaseLagDeg": 103.5308
+      },
+      "K1": {
+        "amplitudeM": 0.25768,
+        "phaseLagDeg": 176.4649
+      },
+      "O1": {
+        "amplitudeM": 0.16175,
+        "phaseLagDeg": 162.7605
+      },
+      "P1": {
+        "amplitudeM": 0.07149,
+        "phaseLagDeg": 174.0094
+      },
+      "Q1": {
+        "amplitudeM": 0.03729,
+        "phaseLagDeg": 154.8001
+      }
+    }
+  },
+  "bali_north": {
+    "id": "bali_north",
+    "code": "bali_north",
+    "nameRu": "Бали, север",
+    "regime": "semidiurnal",
+    "meanLevelM": 1.14,
+    "refMinM": 0.16,
+    "refMaxM": 2.01,
+    "seasonal": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.30192,
+        "phaseLagDeg": 83.6441
+      },
+      "S2": {
+        "amplitudeM": 0.1245,
+        "phaseLagDeg": 92.1338
+      },
+      "N2": {
+        "amplitudeM": 0.06089,
+        "phaseLagDeg": 73.9336
+      },
+      "K2": {
+        "amplitudeM": 0.02733,
+        "phaseLagDeg": 87.9456
+      },
+      "K1": {
+        "amplitudeM": 0.33736,
+        "phaseLagDeg": 174.8138
+      },
+      "O1": {
+        "amplitudeM": 0.21305,
+        "phaseLagDeg": 156.6056
+      },
+      "P1": {
+        "amplitudeM": 0.10805,
+        "phaseLagDeg": 181.8062
+      },
+      "Q1": {
+        "amplitudeM": 0.04328,
+        "phaseLagDeg": 158.3152
+      }
+    }
+  }
+}

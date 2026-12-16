@@ -1,0 +1,233 @@
+{
+  "phuket": {
+    "full": {
+      "n": 51,
+      "meanAbsoluteErrorM": {
+        "meteofrance_wave": [
+          0.1057,
+          0.1826
+        ],
+        "ecmwf_wam025": [
+          0.1433,
+          0.2033
+        ],
+        "ncep_gfswave025": [
+          0.1723,
+          0.2158
+        ],
+        "default": [
+          0.1057,
+          0.1826
+        ],
+        "persistence": [
+          0.1976,
+          0.276
+        ]
+      }
+    },
+    "dec-may": {
+      "n": 28,
+      "meanAbsoluteErrorM": {
+        "meteofrance_wave": [
+          0.1194,
+          0.1879
+        ],
+        "ecmwf_wam025": [
+          0.1556,
+          0.1949
+        ],
+        "ncep_gfswave025": [
+          0.1803,
+          0.1998
+        ],
+        "default": [
+          0.1194,
+          0.1879
+        ],
+        "persistence": [
+          0.1593,
+          0.2256
+        ]
+      }
+    },
+    "jun-nov": {
+      "n": 23,
+      "meanAbsoluteErrorM": {
+        "meteofrance_wave": [
+          0.089,
+          0.1762
+        ],
+        "ecmwf_wam025": [
+          0.1282,
+          0.2136
+        ],
+        "ncep_gfswave025": [
+          0.1626,
+          0.2354
+        ],
+        "default": [
+          0.089,
+          0.1762
+        ],
+        "persistence": [
+          0.2442,
+          0.3373
+        ]
+      }
+    }
+  },
+  "samui": {
+    "full": {
+      "n": 53,
+      "meanAbsoluteErrorM": {
+        "meteofrance_wave": [
+          0.2045,
+          0.2615
+        ],
+        "ecmwf_wam025": [
+          0.1824,
+          0.2423
+        ],
+        "ncep_gfswave025": [
+          0.2181,
+          0.2796
+        ],
+        "default": [
+          0.2045,
+          0.2615
+        ],
+        "persistence": [
+          0.2789,
+          0.3566
+        ]
+      }
+    },
+    "dec-may": {
+      "n": 27,
+      "meanAbsoluteErrorM": {
+        "meteofrance_wave": [
+          0.1752,
+          0.2614
+        ],
+        "ecmwf_wam025": [
+          0.1741,
+          0.2364
+        ],
+        "ncep_gfswave025": [
+          0.2254,
+          0.2666
+        ],
+        "default": [
+          0.1752,
+          0.2614
+        ],
+        "persistence": [
+          0.2936,
+          0.3549
+        ]
+      }
+    },
+    "jun-nov": {
+      "n": 26,
+      "meanAbsoluteErrorM": {
+        "meteofrance_wave": [
+          0.2349,
+          0.2616
+        ],
+        "ecmwf_wam025": [
+          0.1911,
+          0.2484
+        ],
+        "ncep_gfswave025": [
+          0.2104,
+          0.2932
+        ],
+        "default": [
+          0.2349,
+          0.2616
+        ],
+        "persistence": [
+          0.2636,
+          0.3583
+        ]
+      }
+    }
+  },
+  "bali": {
+    "full": {
+      "n": 52,
+      "meanAbsoluteErrorM": {
+        "meteofrance_wave": [
+          0.1354,
+          0.1637
+        ],
+        "ecmwf_wam025": [
+          0.1835,
+          0.1855
+        ],
+        "ncep_gfswave025": [
+          0.1952,
+          0.212
+        ],
+        "default": [
+          0.1354,
+          0.1637
+        ],
+        "persistence": [
+          0.2755,
+          0.4882
+        ]
+      }
+    },
+    "dec-may": {
+      "n": 26,
+      "meanAbsoluteErrorM": {
+        "meteofrance_wave": [
+          0.1268,
+          0.188
+        ],
+        "ecmwf_wam025": [
+          0.2086,
+          0.2247
+        ],
+        "ncep_gfswave025": [
+          0.2308,
+          0.2676
+        ],
+        "default": [
+          0.1268,
+          0.188
+        ],
+        "persistence": [
+          0.263,
+          0.4194
+        ]
+      }
+    },
+    "jun-nov": {
+      "n": 26,
+      "meanAbsoluteErrorM": {
+        "meteofrance_wave": [
+          0.1441,
+          0.1394
+        ],
+        "ecmwf_wam025": [
+          0.1584,
+          0.1463
+        ],
+        "ncep_gfswave025": [
+          0.1595,
+          0.1565
+        ],
+        "default": [
+          0.1441,
+          0.1394
+        ],
+        "persistence": [
+          0.2879,
+          0.557
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,462 @@
+[
+  {
+    "beach": "nai-harn",
+    "height": 0,
+    "tide": 0.4,
+    "visualM": 0,
+    "shoreline": [
+      {
+        "metresFromShore": 5,
+        "medianRangeM": 0,
+        "peakRangeM": 0
+      },
+      {
+        "metresFromShore": 10,
+        "medianRangeM": 0,
+        "peakRangeM": 0
+      },
+      {
+        "metresFromShore": 20,
+        "medianRangeM": 0,
+        "peakRangeM": 0
+      }
+    ],
+    "uprushMps": {
+      "median": 0,
+      "p90": 0,
+      "p99": 0
+    },
+    "requestedPeriodS": 9.5,
+    "effectivePeriodS": 9.5,
+    "samples": 7200,
+    "waves": 0,
+    "period": 0,
+    "depthM": 0.18,
+    "breakerM": 0.755,
+    "travelSeconds": 0.488,
+    "last5mSpeedMps": 2.188,
+    "significantM": 0,
+    "minM": 0,
+    "maxM": 0,
+    "runupRangeM": [
+      -0.1,
+      -0.1
+    ],
+    "edgeClipped": 0,
+    "gl": 0
+  },
+  {
+    "beach": "nai-harn",
+    "height": 0.6,
+    "tide": -0.735,
+    "visualM": 1.112,
+    "shoreline": [
+      {
+        "metresFromShore": 5,
+        "medianRangeM": 0.492,
+        "peakRangeM": 1.132
+      },
+      {
+        "metresFromShore": 10,
+        "medianRangeM": 0.67,
+        "peakRangeM": 1.342
+      },
+      {
+        "metresFromShore": 20,
+        "medianRangeM": 0.88,
+        "peakRangeM": 1.787
+      }
+    ],
+    "uprushMps": {
+      "median": 2,
+      "p90": 4.5,
+      "p99": 6
+    },
+    "requestedPeriodS": 9.2,
+    "effectivePeriodS": 9.2,
+    "samples": 7200,
+    "waves": 44,
+    "period": 7.797,
+    "depthM": 1.225,
+    "breakerM": 45.769,
+    "travelSeconds": 11.338,
+    "last5mSpeedMps": 3.914,
+    "significantM": 1.068,
+    "minM": 0.178,
+    "maxM": 1.573,
+    "runupRangeM": [
+      -1.95,
+      6.55
+    ],
+    "edgeClipped": 0,
+    "gl": 0
+  },
+  {
+    "beach": "nai-harn",
+    "height": 0.6,
+    "tide": 0.165,
+    "visualM": 1.112,
+    "shoreline": [
+      {
+        "metresFromShore": 5,
+        "medianRangeM": 1.028,
+        "peakRangeM": 1.616
+      },
+      {
+        "metresFromShore": 10,
+        "medianRangeM": 0.863,
+        "peakRangeM": 1.418
+      },
+      {
+        "metresFromShore": 20,
+        "medianRangeM": 0.871,
+        "peakRangeM": 1.816
+      }
+    ],
+    "uprushMps": {
+      "median": 2,
+      "p90": 4,
+      "p99": 5.5
+    },
+    "requestedPeriodS": 9.2,
+    "effectivePeriodS": 9.2,
+    "samples": 7200,
+    "waves": 43,
+    "period": 8.21,
+    "depthM": 1.225,
+    "breakerM": 20.849,
+    "travelSeconds": 5.015,
+    "last5mSpeedMps": 4.024,
+    "significantM": 1.127,
+    "minM": 0.258,
+    "maxM": 1.765,
+    "runupRangeM": [
+      -0.553,
+      6.502
+    ],
+    "edgeClipped": 0,
+    "gl": 0
+  },
+  {
+    "beach": "nai-harn",
+    "height": 0.6,
+    "tide": 0.4,
+    "visualM": 1.112,
+    "shoreline": [
+      {
+        "metresFromShore": 5,
+        "medianRangeM": 0.838,
+        "peakRangeM": 1.392
+      },
+      {
+        "metresFromShore": 10,
+        "medianRangeM": 0.865,
+        "peakRangeM": 1.767
+      },
+      {
+        "metresFromShore": 20,
+        "medianRangeM": 0.877,
+        "peakRangeM": 1.834
+      }
+    ],
+    "uprushMps": {
+      "median": 2,
+      "p90": 4,
+      "p99": 5.5
+    },
+    "requestedPeriodS": 9.2,
+    "effectivePeriodS": 9.2,
+    "samples": 7200,
+    "waves": 42,
+    "period": 8.255,
+    "depthM": 1.225,
+    "breakerM": 11.529,
+    "travelSeconds": 2.778,
+    "last5mSpeedMps": 4.042,
+    "significantM": 1.172,
+    "minM": 0.269,
+    "maxM": 1.851,
+    "runupRangeM": [
+      -0.452,
+      6.653
+    ],
+    "edgeClipped": 0,
+    "gl": 0
+  },
+  {
+    "beach": "nai-harn",
+    "height": 0.6,
+    "tide": -1.2,
+    "visualM": 1.184,
+    "shoreline": [
+      {
+        "metresFromShore": 5,
+        "medianRangeM": 0.52,
+        "peakRangeM": 1.067
+      },
+      {
+        "metresFromShore": 10,
+        "medianRangeM": 0.677,
+        "peakRangeM": 1.309
+      },
+      {
+        "metresFromShore": 20,
+        "medianRangeM": 0.959,
+        "peakRangeM": 1.817
+      }
+    ],
+    "uprushMps": {
+      "median": 1.75,
+      "p90": 3.5,
+      "p99": 4.5
+    },
+    "requestedPeriodS": 10.5,
+    "effectivePeriodS": 10.5,
+    "samples": 7200,
+    "waves": 35,
+    "period": 9.936,
+    "depthM": 1.304,
+    "breakerM": 34.959,
+    "travelSeconds": 8.41,
+    "last5mSpeedMps": 4.046,
+    "significantM": 1.238,
+    "minM": 0.335,
+    "maxM": 1.681,
+    "runupRangeM": [
+      -2.1,
+      6.25
+    ],
+    "edgeClipped": 0,
+    "gl": 0
+  },
+  {
+    "beach": "nai-harn",
+    "height": 1.9,
+    "tide": 0.4,
+    "visualM": 2.185,
+    "shoreline": [
+      {
+        "metresFromShore": 5,
+        "medianRangeM": 1.72,
+        "peakRangeM": 3.165
+      },
+      {
+        "metresFromShore": 10,
+        "medianRangeM": 2.029,
+        "peakRangeM": 3.364
+      },
+      {
+        "metresFromShore": 20,
+        "medianRangeM": 2.162,
+        "peakRangeM": 3.756
+      }
+    ],
+    "uprushMps": {
+      "median": 2.499,
+      "p90": 5.75,
+      "p99": 7.75
+    },
+    "requestedPeriodS": 9.5,
+    "effectivePeriodS": 9.5,
+    "samples": 7200,
+    "waves": 36,
+    "period": 9.682,
+    "depthM": 2.407,
+    "breakerM": 54.64,
+    "travelSeconds": 9.594,
+    "last5mSpeedMps": 5.494,
+    "significantM": 2.167,
+    "minM": 0.582,
+    "maxM": 3.184,
+    "runupRangeM": [
+      -0.7,
+      7.809
+    ],
+    "edgeClipped": 0,
+    "gl": 0
+  },
+  {
+    "beach": "nai-harn",
+    "height": 1.9,
+    "tide": -0.88,
+    "visualM": 2.185,
+    "shoreline": [
+      {
+        "metresFromShore": 5,
+        "medianRangeM": 0.807,
+        "peakRangeM": 1.801
+      },
+      {
+        "metresFromShore": 10,
+        "medianRangeM": 1.048,
+        "peakRangeM": 2.261
+      },
+      {
+        "metresFromShore": 20,
+        "medianRangeM": 1.26,
+        "peakRangeM": 2.803
+      }
+    ],
+    "uprushMps": {
+      "median": 2,
+      "p90": 4,
+      "p99": 5.25
+    },
+    "requestedPeriodS": 9.5,
+    "effectivePeriodS": 9.5,
+    "samples": 7200,
+    "waves": 38,
+    "period": 9.22,
+    "depthM": 2.407,
+    "breakerM": 62.504,
+    "travelSeconds": 11.222,
+    "last5mSpeedMps": 5.418,
+    "significantM": 2.216,
+    "minM": 0.482,
+    "maxM": 3.282,
+    "runupRangeM": [
+      -2.15,
+      7
+    ],
+    "edgeClipped": 0,
+    "gl": 0
+  },
+  {
+    "beach": "nai-harn",
+    "height": 6,
+    "tide": 0.4,
+    "visualM": 6,
+    "shoreline": [
+      {
+        "metresFromShore": 5,
+        "medianRangeM": 3.434,
+        "peakRangeM": 4.293
+      },
+      {
+        "metresFromShore": 10,
+        "medianRangeM": 3.649,
+        "peakRangeM": 4.547
+      },
+      {
+        "metresFromShore": 20,
+        "medianRangeM": 4.186,
+        "peakRangeM": 5.115
+      }
+    ],
+    "uprushMps": {
+      "median": 2.123,
+      "p90": 5.751,
+      "p99": 7.001
+    },
+    "requestedPeriodS": 9.5,
+    "effectivePeriodS": 9.5,
+    "samples": 7200,
+    "waves": 36,
+    "period": 9.622,
+    "depthM": 7.692,
+    "breakerM": 144.267,
+    "travelSeconds": 18.485,
+    "last5mSpeedMps": 7.337,
+    "significantM": 6.267,
+    "minM": 3.832,
+    "maxM": 7.149,
+    "runupRangeM": [
+      -0.362,
+      7.218
+    ],
+    "edgeClipped": 0,
+    "gl": 0
+  },
+  {
+    "beach": "nai-harn",
+    "height": 15,
+    "tide": 0.4,
+    "visualM": 15,
+    "shoreline": [
+      {
+        "metresFromShore": 5,
+        "medianRangeM": 2.396,
+        "peakRangeM": 2.725
+      },
+      {
+        "metresFromShore": 10,
+        "medianRangeM": 5.068,
+        "peakRangeM": 5.876
+      },
+      {
+        "metresFromShore": 20,
+        "medianRangeM": 7.255,
+        "peakRangeM": 8.614
+      }
+    ],
+    "uprushMps": {
+      "median": 2.009,
+      "p90": 7.754,
+      "p99": 12.502
+    },
+    "requestedPeriodS": 17,
+    "effectivePeriodS": 17,
+    "samples": 7200,
+    "waves": 19,
+    "period": 17.118,
+    "depthM": 19.231,
+    "breakerM": 339.835,
+    "travelSeconds": 27.188,
+    "last5mSpeedMps": 11.668,
+    "significantM": 15.216,
+    "minM": 12.104,
+    "maxM": 15.637,
+    "runupRangeM": [
+      -0.787,
+      13.234
+    ],
+    "edgeClipped": 0,
+    "gl": 0
+  },
+  {
+    "beach": "nai-harn",
+    "height": 18,
+    "tide": 0.4,
+    "visualM": 18,
+    "shoreline": [
+      {
+        "metresFromShore": 5,
+        "medianRangeM": 2.07,
+        "peakRangeM": 2.413
+      },
+      {
+        "metresFromShore": 10,
+        "medianRangeM": 4.963,
+        "peakRangeM": 5.676
+      },
+      {
+        "metresFromShore": 20,
+        "medianRangeM": 8.371,
+        "peakRangeM": 9.854
+      }
+    ],
+    "uprushMps": {
+      "median": 1.765,
+      "p90": 8.255,
+      "p99": 11.005
+    },
+    "requestedPeriodS": 3,
+    "effectivePeriodS": 13.125,
+    "samples": 7200,
+    "waves": 26,
+    "period": 13.262,
+    "depthM": 23.077,
+    "breakerM": 405.024,
+    "travelSeconds": 30.892,
+    "last5mSpeedMps": 12.311,
+    "significantM": 18.012,
+    "minM": 14.417,
+    "maxM": 18.324,
+    "runupRangeM": [
+      -0.572,
+      9.991
+    ],
+    "edgeClipped": 0,
+    "gl": 0
+  }
+]

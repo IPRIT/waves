@@ -1,0 +1,632 @@
+{
+  "heightM": 0.6,
+  "requestedPeriodS": 9.2,
+  "samples": 2300,
+  "stepSeconds": 0.05,
+  "comparisons": [
+    {
+      "beach": "nai-harn",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.498,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 0.75,
+          "p90": 1.5,
+          "p99": 2.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 0.912,
+        "last5mSpeedMps": 3.914,
+        "uprushMps": {
+          "median": 2,
+          "p90": 4.25,
+          "p99": 6.25
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "nai-harn",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.61,
+        "last5mSpeedMps": 2.535,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2,
+          "p99": 2.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.093,
+        "last5mSpeedMps": 4.024,
+        "uprushMps": {
+          "median": 2,
+          "p90": 4,
+          "p99": 6
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "kata",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.592,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1,
+          "p90": 1.75,
+          "p99": 2.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.079,
+        "last5mSpeedMps": 3.979,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.25,
+          "p99": 4.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "kata",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.645,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2,
+          "p99": 2.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.163,
+        "last5mSpeedMps": 3.993,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.5,
+          "p99": 5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "kata-noi",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.618,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1,
+          "p90": 2,
+          "p99": 2.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.222,
+        "last5mSpeedMps": 3.94,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.5,
+          "p99": 5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "kata-noi",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.631,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2,
+          "p99": 2.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.175,
+        "last5mSpeedMps": 3.948,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.5,
+          "p99": 5.25
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "karon",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.539,
+        "last5mSpeedMps": 2.415,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2.25,
+          "p99": 2.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.177,
+        "last5mSpeedMps": 3.907,
+        "uprushMps": {
+          "median": 2,
+          "p90": 3.75,
+          "p99": 5.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "karon",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.638,
+        "last5mSpeedMps": 2.419,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2.25,
+          "p99": 3
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.283,
+        "last5mSpeedMps": 3.913,
+        "uprushMps": {
+          "median": 2,
+          "p90": 4,
+          "p99": 5.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "patong",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.567,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1,
+          "p90": 1.75,
+          "p99": 2.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 0.959,
+        "last5mSpeedMps": 3.971,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.25,
+          "p99": 4.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "patong",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.631,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2,
+          "p99": 2.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.123,
+        "last5mSpeedMps": 3.985,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.5,
+          "p99": 5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "kamala",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.548,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1,
+          "p90": 2,
+          "p99": 2.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.082,
+        "last5mSpeedMps": 3.964,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.25,
+          "p99": 4.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "kamala",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.632,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2,
+          "p99": 2.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.187,
+        "last5mSpeedMps": 3.977,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.5,
+          "p99": 5.25
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "surin",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.605,
+        "last5mSpeedMps": 2.423,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2.25,
+          "p99": 2.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.177,
+        "last5mSpeedMps": 3.869,
+        "uprushMps": {
+          "median": 2,
+          "p90": 3.75,
+          "p99": 5.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "surin",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.62,
+        "last5mSpeedMps": 2.43,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2.5,
+          "p99": 3.25
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.218,
+        "last5mSpeedMps": 3.876,
+        "uprushMps": {
+          "median": 2,
+          "p90": 4,
+          "p99": 5.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "bang-tao",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.621,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1,
+          "p90": 2,
+          "p99": 2.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.15,
+        "last5mSpeedMps": 3.943,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.5,
+          "p99": 5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "bang-tao",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.624,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2,
+          "p99": 2.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.152,
+        "last5mSpeedMps": 3.951,
+        "uprushMps": {
+          "median": 2,
+          "p90": 3.5,
+          "p99": 5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "mai-khao",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.587,
+        "last5mSpeedMps": 2.418,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2.25,
+          "p99": 2.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.184,
+        "last5mSpeedMps": 3.884,
+        "uprushMps": {
+          "median": 2,
+          "p90": 3.75,
+          "p99": 5.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "mai-khao",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.633,
+        "last5mSpeedMps": 2.424,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2.25,
+          "p99": 2.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.286,
+        "last5mSpeedMps": 3.89,
+        "uprushMps": {
+          "median": 2,
+          "p90": 3.75,
+          "p99": 5.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "nai-yang",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.611,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1,
+          "p90": 1.75,
+          "p99": 2.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 0.97,
+        "last5mSpeedMps": 3.988,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.25,
+          "p99": 4.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "nai-yang",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.662,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2,
+          "p99": 2.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.157,
+        "last5mSpeedMps": 4.003,
+        "uprushMps": {
+          "median": 1.75,
+          "p90": 3.5,
+          "p99": 5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "kalim",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.599,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2.5,
+          "p99": 3
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.108,
+        "last5mSpeedMps": 3.935,
+        "uprushMps": {
+          "median": 2.25,
+          "p90": 4.25,
+          "p99": 5.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "kalim",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.615,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1.5,
+          "p90": 2.5,
+          "p99": 3
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.164,
+        "last5mSpeedMps": 3.941,
+        "uprushMps": {
+          "median": 2.25,
+          "p90": 4.25,
+          "p99": 6.25
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "ya-nui",
+      "tide": -0.735,
+      "before": {
+        "significantM": 0.63,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1,
+          "p90": 2,
+          "p99": 2.5
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.19,
+        "last5mSpeedMps": 3.937,
+        "uprushMps": {
+          "median": 2,
+          "p90": 3.75,
+          "p99": 5.25
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    },
+    {
+      "beach": "ya-nui",
+      "tide": 0.165,
+      "before": {
+        "significantM": 0.633,
+        "last5mSpeedMps": 2.41,
+        "uprushMps": {
+          "median": 1.25,
+          "p90": 2,
+          "p99": 2.75
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      },
+      "after": {
+        "significantM": 1.128,
+        "last5mSpeedMps": 3.944,
+        "uprushMps": {
+          "median": 2,
+          "p90": 3.5,
+          "p99": 5.25
+        },
+        "edgeClipped": 0,
+        "gl": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+__pycache__/
+.playwright/
+*.tsbuildinfo
+.DS_Store
+
+site-output/
+.openai/
+.env
+.env.*
+!.env.example

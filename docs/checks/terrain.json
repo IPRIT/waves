@@ -1,0 +1,2312 @@
+{
+  "coasts/kata": {
+    "near": 43473,
+    "deltaDominant": 37339,
+    "medianChangeM": 1.74,
+    "maxElevationM": 478.62
+  },
+  "coasts/kata-noi": {
+    "near": 43714,
+    "deltaDominant": 29159,
+    "medianChangeM": 1.39,
+    "maxElevationM": 460.25
+  },
+  "coasts/karon": {
+    "near": 40856,
+    "deltaDominant": 33615,
+    "medianChangeM": 0.94,
+    "maxElevationM": 495.88
+  },
+  "coasts/kalim": {
+    "near": 41887,
+    "deltaDominant": 28069,
+    "medianChangeM": 1.31,
+    "maxElevationM": 521.38
+  },
+  "coasts/patong": {
+    "near": 41626,
+    "deltaDominant": 38779,
+    "medianChangeM": 2.22,
+    "maxElevationM": 531.25
+  },
+  "coasts/kamala": {
+    "near": 42350,
+    "deltaDominant": 39531,
+    "medianChangeM": 2.43,
+    "maxElevationM": 514.75
+  },
+  "coasts/surin": {
+    "near": 42730,
+    "deltaDominant": 32823,
+    "medianChangeM": 3.39,
+    "maxElevationM": 485.12
+  },
+  "coasts/bang-tao": {
+    "near": 41193,
+    "deltaDominant": 26931,
+    "medianChangeM": 7.21,
+    "maxElevationM": 513.62
+  },
+  "coasts/nai-harn": {
+    "near": 45193,
+    "deltaDominant": 26796,
+    "medianChangeM": 2.98,
+    "maxElevationM": 372.5
+  },
+  "coasts/nai-yang": {
+    "near": 43037,
+    "deltaDominant": 39516,
+    "medianChangeM": 5.17,
+    "maxElevationM": 403.62
+  },
+  "coasts/mai-khao": {
+    "near": 40919,
+    "deltaDominant": 37563,
+    "medianChangeM": 8.3,
+    "maxElevationM": 278.38
+  },
+  "coasts/memories-pakarang": {
+    "near": 41378,
+    "deltaDominant": 31436,
+    "medianChangeM": 4.22,
+    "maxElevationM": 485.5
+  },
+  "coasts/nang-thong": {
+    "near": 41870,
+    "deltaDominant": 34605,
+    "medianChangeM": 2.27,
+    "maxElevationM": 647.62
+  },
+  "coasts/bang-niang": {
+    "near": 40187,
+    "deltaDominant": 38601,
+    "medianChangeM": 4.52,
+    "maxElevationM": 681.62
+  },
+  "coasts/railay-west": {
+    "near": 48680,
+    "deltaDominant": 37856,
+    "medianChangeM": 4.05,
+    "maxElevationM": 354.62
+  },
+  "coasts/ao-nang": {
+    "near": 40804,
+    "deltaDominant": 32007,
+    "medianChangeM": 2.82,
+    "maxElevationM": 487.75
+  },
+  "coasts/koh-lanta-klong-dao": {
+    "near": 41302,
+    "deltaDominant": 38000,
+    "medianChangeM": 2.76,
+    "maxElevationM": 263.62
+  },
+  "coasts/koh-phi-phi-loh-dalum": {
+    "near": 44898,
+    "deltaDominant": 34771,
+    "medianChangeM": 2.5,
+    "maxElevationM": 197.62
+  },
+  "coasts/koh-lipe-pattaya": {
+    "near": 45957,
+    "deltaDominant": 44249,
+    "medianChangeM": 5.05,
+    "maxElevationM": 671.62
+  },
+  "coasts/koh-yao-yai-loh-paret": {
+    "near": 41773,
+    "deltaDominant": 34311,
+    "medianChangeM": 3.07,
+    "maxElevationM": 315.88
+  },
+  "coasts/samui-chaweng": {
+    "near": 45185,
+    "deltaDominant": 38600,
+    "medianChangeM": 1.11,
+    "maxElevationM": 614.88
+  },
+  "coasts/samui-lamai": {
+    "near": 41206,
+    "deltaDominant": 37371,
+    "medianChangeM": 2.15,
+    "maxElevationM": 614.25
+  },
+  "coasts/samui-bophut-maenam": {
+    "near": 43065,
+    "deltaDominant": 41677,
+    "medianChangeM": 1.38,
+    "maxElevationM": 607.38
+  },
+  "coasts/samui-lipa-noi": {
+    "near": 41174,
+    "deltaDominant": 39192,
+    "medianChangeM": 1.64,
+    "maxElevationM": 619.62
+  },
+  "coasts/phangan-haad-rin": {
+    "near": 47315,
+    "deltaDominant": 38453,
+    "medianChangeM": 1.54,
+    "maxElevationM": 517.0
+  },
+  "coasts/phangan-thong-nai-pan": {
+    "near": 46865,
+    "deltaDominant": 36788,
+    "medianChangeM": 1.5,
+    "maxElevationM": 610.88
+  },
+  "coasts/phangan-srithanu": {
+    "near": 44508,
+    "deltaDominant": 40230,
+    "medianChangeM": 2.16,
+    "maxElevationM": 605.75
+  },
+  "coasts/tao-sairee": {
+    "near": 43589,
+    "deltaDominant": 41851,
+    "medianChangeM": 1.38,
+    "maxElevationM": 365.0
+  },
+  "coasts/hua-hin": {
+    "near": 39928,
+    "deltaDominant": 37311,
+    "medianChangeM": 4.58,
+    "maxElevationM": 421.25
+  },
+  "coasts/cha-am": {
+    "near": 40784,
+    "deltaDominant": 36136,
+    "medianChangeM": 2.24,
+    "maxElevationM": 211.0
+  },
+  "coasts/prachuap-ao-manao": {
+    "near": 43882,
+    "deltaDominant": 43304,
+    "medianChangeM": 1.31,
+    "maxElevationM": 222.88
+  },
+  "coasts/koh-chang-lonely-whitesand": {
+    "near": 42766,
+    "deltaDominant": 7604,
+    "medianChangeM": 2.51,
+    "maxElevationM": 726.62
+  },
+  "coasts/koh-samet-sai-kaew": {
+    "near": 41513,
+    "deltaDominant": 36913,
+    "medianChangeM": 1.76,
+    "maxElevationM": 121.12
+  },
+  "coasts/rayong-mae-ramphueng": {
+    "near": 40563,
+    "deltaDominant": 32123,
+    "medianChangeM": 2.08,
+    "maxElevationM": 536.75
+  },
+  "coasts/jomtien-pattaya": {
+    "near": 40453,
+    "deltaDominant": 28084,
+    "medianChangeM": 3.69,
+    "maxElevationM": 90.62
+  },
+  "coasts/songkhla-samila": {
+    "near": 37772,
+    "deltaDominant": 34758,
+    "medianChangeM": 5.03,
+    "maxElevationM": 189.12
+  },
+  "coasts/ya-nui": {
+    "near": 50058,
+    "deltaDominant": 35715,
+    "medianChangeM": 5.7,
+    "maxElevationM": 397.88
+  },
+  "coasts/bali-kuta": {
+    "near": 40820,
+    "deltaDominant": 37898,
+    "medianChangeM": 0.92,
+    "maxElevationM": 68.25
+  },
+  "coasts/bali-seminyak": {
+    "near": 38902,
+    "deltaDominant": 34819,
+    "medianChangeM": 2.37,
+    "maxElevationM": 92.12
+  },
+  "coasts/bali-canggu": {
+    "near": 40241,
+    "deltaDominant": 37871,
+    "medianChangeM": 0.99,
+    "maxElevationM": 91.88
+  },
+  "coasts/bali-echo": {
+    "near": 39569,
+    "deltaDominant": 35398,
+    "medianChangeM": 1.24,
+    "maxElevationM": 92.12
+  },
+  "coasts/bali-jimbaran": {
+    "near": 43806,
+    "deltaDominant": 39839,
+    "medianChangeM": 1.21,
+    "maxElevationM": 210.12
+  },
+  "coasts/bali-uluwatu": {
+    "near": 33730,
+    "deltaDominant": 3363,
+    "medianChangeM": 2.33,
+    "maxElevationM": 209.25
+  },
+  "coasts/bali-padang": {
+    "near": 50081,
+    "deltaDominant": 5081,
+    "medianChangeM": 3.64,
+    "maxElevationM": 210.5
+  },
+  "coasts/bali-bingin": {
+    "near": 40952,
+    "deltaDominant": 3738,
+    "medianChangeM": 9.37,
+    "maxElevationM": 206.38
+  },
+  "coasts/bali-dreamland": {
+    "near": 40097,
+    "deltaDominant": 24319,
+    "medianChangeM": 4.0,
+    "maxElevationM": 205.5
+  },
+  "coasts/bali-balangan": {
+    "near": 40663,
+    "deltaDominant": 20653,
+    "medianChangeM": 2.93,
+    "maxElevationM": 205.62
+  },
+  "coasts/bali-melasti": {
+    "near": 43748,
+    "deltaDominant": 4516,
+    "medianChangeM": 4.56,
+    "maxElevationM": 204.38
+  },
+  "coasts/bali-pandawa": {
+    "near": 40515,
+    "deltaDominant": 17354,
+    "medianChangeM": 1.98,
+    "maxElevationM": 207.0
+  },
+  "coasts/bali-nusa-dua": {
+    "near": 38402,
+    "deltaDominant": 29410,
+    "medianChangeM": 2.46,
+    "maxElevationM": 159.62
+  },
+  "coasts/bali-sanur": {
+    "near": 37504,
+    "deltaDominant": 34866,
+    "medianChangeM": 1.83,
+    "maxElevationM": 56.0
+  },
+  "coasts/bali-keramas": {
+    "near": 40014,
+    "deltaDominant": 37137,
+    "medianChangeM": 1.43,
+    "maxElevationM": 255.0
+  },
+  "coasts/bali-amed": {
+    "near": 42763,
+    "deltaDominant": 38326,
+    "medianChangeM": 1.04,
+    "maxElevationM": 1074.38
+  },
+  "coasts/bali-lovina": {
+    "near": 44717,
+    "deltaDominant": 41990,
+    "medianChangeM": 1.07,
+    "maxElevationM": 1097.75
+  },
+  "phuket/kata": {
+    "near": 100290,
+    "deltaDominant": 91312,
+    "medianChangeM": 1.75,
+    "maxElevationM": 471.12
+  },
+  "phuket/kata-noi": {
+    "near": 102192,
+    "deltaDominant": 61349,
+    "medianChangeM": 1.46,
+    "maxElevationM": 452.25
+  },
+  "phuket/karon": {
+    "near": 94306,
+    "deltaDominant": 83167,
+    "medianChangeM": 0.98,
+    "maxElevationM": 488.25
+  },
+  "phuket/kalim": {
+    "near": 96910,
+    "deltaDominant": 46477,
+    "medianChangeM": 1.33,
+    "maxElevationM": 525.25
+  },
+  "phuket/patong": {
+    "near": 96058,
+    "deltaDominant": 91696,
+    "medianChangeM": 2.31,
+    "maxElevationM": 531.5
+  },
+  "phuket/kamala": {
+    "near": 97469,
+    "deltaDominant": 92025,
+    "medianChangeM": 2.47,
+    "maxElevationM": 506.12
+  },
+  "phuket/surin": {
+    "near": 97955,
+    "deltaDominant": 68574,
+    "medianChangeM": 3.55,
+    "maxElevationM": 528.25
+  },
+  "phuket/bang-tao": {
+    "near": 95022,
+    "deltaDominant": 54249,
+    "medianChangeM": 6.48,
+    "maxElevationM": 520.0
+  },
+  "phuket/nai-harn": {
+    "near": 107245,
+    "deltaDominant": 62758,
+    "medianChangeM": 3.84,
+    "maxElevationM": 361.62
+  },
+  "phuket/nai-yang": {
+    "near": 99350,
+    "deltaDominant": 94720,
+    "medianChangeM": 4.31,
+    "maxElevationM": 407.75
+  },
+  "phuket/mai-khao": {
+    "near": 94148,
+    "deltaDominant": 82848,
+    "medianChangeM": 5.6,
+    "maxElevationM": 305.75
+  },
+  "phuket/ya-nui": {
+    "near": 121409,
+    "deltaDominant": 70113,
+    "medianChangeM": 7.23,
+    "maxElevationM": 397.12
+  },
+  "phuket/pk000": {
+    "near": 52189,
+    "deltaDominant": 47200,
+    "medianChangeM": 11.18,
+    "maxElevationM": 430.12
+  },
+  "phuket/pk001": {
+    "near": 114748,
+    "deltaDominant": 106891,
+    "medianChangeM": 1.68,
+    "maxElevationM": 341.75
+  },
+  "phuket/pk002": {
+    "near": 39237,
+    "deltaDominant": 34231,
+    "medianChangeM": 13.33,
+    "maxElevationM": 242.38
+  },
+  "phuket/pk003": {
+    "near": 126311,
+    "deltaDominant": 121788,
+    "medianChangeM": 4.56,
+    "maxElevationM": 474.38
+  },
+  "phuket/pk004": {
+    "near": 67489,
+    "deltaDominant": 28355,
+    "medianChangeM": 6.49,
+    "maxElevationM": 434.62
+  },
+  "phuket/pk005": {
+    "near": 69520,
+    "deltaDominant": 58668,
+    "medianChangeM": 3.78,
+    "maxElevationM": 234.0
+  },
+  "phuket/pk006": {
+    "near": 93258,
+    "deltaDominant": 90097,
+    "medianChangeM": 2.32,
+    "maxElevationM": 492.38
+  },
+  "phuket/pk007": {
+    "near": 62694,
+    "deltaDominant": 56626,
+    "medianChangeM": 13.52,
+    "maxElevationM": 297.5
+  },
+  "phuket/pk008": {
+    "near": 105929,
+    "deltaDominant": 15970,
+    "medianChangeM": 2.28,
+    "maxElevationM": 314.88
+  },
+  "phuket/pk009": {
+    "near": 92796,
+    "deltaDominant": 61888,
+    "medianChangeM": 1.07,
+    "maxElevationM": 504.62
+  },
+  "phuket/pk010": {
+    "near": 111167,
+    "deltaDominant": 103291,
+    "medianChangeM": 3.08,
+    "maxElevationM": 474.62
+  },
+  "phuket/pk011": {
+    "near": 91555,
+    "deltaDominant": 78509,
+    "medianChangeM": 3.17,
+    "maxElevationM": 435.0
+  },
+  "phuket/pk012": {
+    "near": 76616,
+    "deltaDominant": 54057,
+    "medianChangeM": 3.81,
+    "maxElevationM": 442.12
+  },
+  "phuket/pk013": {
+    "near": 88878,
+    "deltaDominant": 86425,
+    "medianChangeM": 1.41,
+    "maxElevationM": 495.5
+  },
+  "phuket/pk014": {
+    "near": 134833,
+    "deltaDominant": 130773,
+    "medianChangeM": 1.36,
+    "maxElevationM": 414.88
+  },
+  "phuket/pk015": {
+    "near": 59947,
+    "deltaDominant": 8171,
+    "medianChangeM": 3.83,
+    "maxElevationM": 513.5
+  },
+  "phuket/pk016": {
+    "near": 65077,
+    "deltaDominant": 21654,
+    "medianChangeM": 6.35,
+    "maxElevationM": 501.88
+  },
+  "phuket/pk017": {
+    "near": 50189,
+    "deltaDominant": 23409,
+    "medianChangeM": 7.79,
+    "maxElevationM": 427.12
+  },
+  "phuket/pk018": {
+    "near": 93824,
+    "deltaDominant": 90248,
+    "medianChangeM": 1.9,
+    "maxElevationM": 231.25
+  },
+  "phuket/pk019": {
+    "near": 58711,
+    "deltaDominant": 56508,
+    "medianChangeM": 3.52,
+    "maxElevationM": 259.12
+  },
+  "phuket/pk020": {
+    "near": 78876,
+    "deltaDominant": 11185,
+    "medianChangeM": 2.7,
+    "maxElevationM": 315.38
+  },
+  "phuket/pk021": {
+    "near": 28182,
+    "deltaDominant": 24118,
+    "medianChangeM": 16.95,
+    "maxElevationM": 427.88
+  },
+  "phuket/pk022": {
+    "near": 65976,
+    "deltaDominant": 63239,
+    "medianChangeM": 1.92,
+    "maxElevationM": 291.88
+  },
+  "phuket/pk023": {
+    "near": 59408,
+    "deltaDominant": 14536,
+    "medianChangeM": 9.17,
+    "maxElevationM": 497.25
+  },
+  "phuket/pk024": {
+    "near": 90712,
+    "deltaDominant": 50024,
+    "medianChangeM": 5.28,
+    "maxElevationM": 450.62
+  },
+  "phuket/pk025": {
+    "near": 95671,
+    "deltaDominant": 89897,
+    "medianChangeM": 4.35,
+    "maxElevationM": 483.25
+  },
+  "phuket/pk026": {
+    "near": 65967,
+    "deltaDominant": 65157,
+    "medianChangeM": 5.32,
+    "maxElevationM": 369.62
+  },
+  "phuket/pk027": {
+    "near": 109305,
+    "deltaDominant": 104035,
+    "medianChangeM": 1.09,
+    "maxElevationM": 506.38
+  },
+  "phuket/pk028": {
+    "near": 99866,
+    "deltaDominant": 97086,
+    "medianChangeM": 2.72,
+    "maxElevationM": 300.12
+  },
+  "phuket/pk029": {
+    "near": 148847,
+    "deltaDominant": 121403,
+    "medianChangeM": 1.76,
+    "maxElevationM": 434.12
+  },
+  "phuket/pk030": {
+    "near": 104256,
+    "deltaDominant": 100992,
+    "medianChangeM": 3.84,
+    "maxElevationM": 501.75
+  },
+  "phuket/pk031": {
+    "near": 100105,
+    "deltaDominant": 87427,
+    "medianChangeM": 2.91,
+    "maxElevationM": 436.5
+  },
+  "phuket/pk032": {
+    "near": 78595,
+    "deltaDominant": 40035,
+    "medianChangeM": 22.9,
+    "maxElevationM": 419.25
+  },
+  "phuket/pk033": {
+    "near": 93278,
+    "deltaDominant": 88817,
+    "medianChangeM": 3.2,
+    "maxElevationM": 409.38
+  },
+  "phuket/pk034": {
+    "near": 95532,
+    "deltaDominant": 90406,
+    "medianChangeM": 1.77,
+    "maxElevationM": 423.25
+  },
+  "phuket/pk035": {
+    "near": 50766,
+    "deltaDominant": 9940,
+    "medianChangeM": 4.62,
+    "maxElevationM": 402.5
+  },
+  "phuket/pk036": {
+    "near": 56343,
+    "deltaDominant": 24403,
+    "medianChangeM": 14.78,
+    "maxElevationM": 515.75
+  },
+  "phuket/pk037": {
+    "near": 116908,
+    "deltaDominant": 82220,
+    "medianChangeM": 4.38,
+    "maxElevationM": 503.5
+  },
+  "phuket/pk038": {
+    "near": 93462,
+    "deltaDominant": 93033,
+    "medianChangeM": 1.16,
+    "maxElevationM": 502.5
+  },
+  "phuket/pk039": {
+    "near": 100793,
+    "deltaDominant": 91136,
+    "medianChangeM": 1.85,
+    "maxElevationM": 336.12
+  },
+  "phuket/pk040": {
+    "near": 79491,
+    "deltaDominant": 15930,
+    "medianChangeM": 3.39,
+    "maxElevationM": 507.75
+  },
+  "phuket/pk041": {
+    "near": 87627,
+    "deltaDominant": 15518,
+    "medianChangeM": 2.7,
+    "maxElevationM": 523.62
+  },
+  "phuket/pk042": {
+    "near": 99463,
+    "deltaDominant": 31659,
+    "medianChangeM": 1.55,
+    "maxElevationM": 429.25
+  },
+  "phuket/pk043": {
+    "near": 94821,
+    "deltaDominant": 43479,
+    "medianChangeM": 5.8,
+    "maxElevationM": 427.5
+  },
+  "phuket/pk044": {
+    "near": 95207,
+    "deltaDominant": 94856,
+    "medianChangeM": 1.63,
+    "maxElevationM": 480.12
+  },
+  "phuket/pk045": {
+    "near": 121177,
+    "deltaDominant": 112476,
+    "medianChangeM": 2.89,
+    "maxElevationM": 252.62
+  },
+  "phuket/pk046": {
+    "near": 94339,
+    "deltaDominant": 83006,
+    "medianChangeM": 2.98,
+    "maxElevationM": 265.12
+  },
+  "phuket/pk047": {
+    "near": 93774,
+    "deltaDominant": 89095,
+    "medianChangeM": 3.21,
+    "maxElevationM": 215.75
+  },
+  "phuket/pk048": {
+    "near": 34743,
+    "deltaDominant": 31083,
+    "medianChangeM": 22.96,
+    "maxElevationM": 490.38
+  },
+  "phuket/pk049": {
+    "near": 55500,
+    "deltaDominant": 52887,
+    "medianChangeM": 3.06,
+    "maxElevationM": 308.12
+  },
+  "phuket/pk050": {
+    "near": 117929,
+    "deltaDominant": 74337,
+    "medianChangeM": 2.14,
+    "maxElevationM": 386.0
+  },
+  "phuket/pk051": {
+    "near": 72325,
+    "deltaDominant": 28730,
+    "medianChangeM": 8.22,
+    "maxElevationM": 422.0
+  },
+  "phuket/pk052": {
+    "near": 101033,
+    "deltaDominant": 97024,
+    "medianChangeM": 4.31,
+    "maxElevationM": 512.12
+  },
+  "phuket/pk053": {
+    "near": 101562,
+    "deltaDominant": 61815,
+    "medianChangeM": 7.31,
+    "maxElevationM": 416.62
+  },
+  "phuket/pk054": {
+    "near": 120902,
+    "deltaDominant": 58147,
+    "medianChangeM": 4.9,
+    "maxElevationM": 528.25
+  },
+  "phuket/pk055": {
+    "near": 167535,
+    "deltaDominant": 153955,
+    "medianChangeM": 3.23,
+    "maxElevationM": 441.12
+  },
+  "phuket/pk056": {
+    "near": 59318,
+    "deltaDominant": 26658,
+    "medianChangeM": 3.33,
+    "maxElevationM": 363.75
+  },
+  "phuket/pk057": {
+    "near": 60419,
+    "deltaDominant": 45581,
+    "medianChangeM": 18.2,
+    "maxElevationM": 489.88
+  },
+  "phuket/pk058": {
+    "near": 92829,
+    "deltaDominant": 90073,
+    "medianChangeM": 2.89,
+    "maxElevationM": 368.75
+  },
+  "phuket/pk059": {
+    "near": 54998,
+    "deltaDominant": 35244,
+    "medianChangeM": 8.39,
+    "maxElevationM": 443.25
+  },
+  "phuket/pk060": {
+    "near": 95220,
+    "deltaDominant": 67615,
+    "medianChangeM": 2.48,
+    "maxElevationM": 491.0
+  },
+  "phuket/pk061": {
+    "near": 93636,
+    "deltaDominant": 86007,
+    "medianChangeM": 18.22,
+    "maxElevationM": 417.25
+  },
+  "phuket/pk062": {
+    "near": 84652,
+    "deltaDominant": 13462,
+    "medianChangeM": 4.52,
+    "maxElevationM": 372.62
+  },
+  "phuket/pk063": {
+    "near": 169972,
+    "deltaDominant": 168758,
+    "medianChangeM": 1.0,
+    "maxElevationM": 337.38
+  },
+  "phuket/pk064": {
+    "near": 108944,
+    "deltaDominant": 101265,
+    "medianChangeM": 2.69,
+    "maxElevationM": 499.0
+  },
+  "phuket/pk065": {
+    "near": 93836,
+    "deltaDominant": 80929,
+    "medianChangeM": 3.28,
+    "maxElevationM": 502.0
+  },
+  "phuket/pk066": {
+    "near": 90772,
+    "deltaDominant": 9377,
+    "medianChangeM": 13.75,
+    "maxElevationM": 398.62
+  },
+  "phuket/pk067": {
+    "near": 90861,
+    "deltaDominant": 86781,
+    "medianChangeM": 3.77,
+    "maxElevationM": 433.5
+  },
+  "phuket/pk068": {
+    "near": 115312,
+    "deltaDominant": 112981,
+    "medianChangeM": 1.63,
+    "maxElevationM": 410.38
+  },
+  "phuket/pk069": {
+    "near": 93233,
+    "deltaDominant": 85530,
+    "medianChangeM": 11.47,
+    "maxElevationM": 435.25
+  },
+  "phuket/pk070": {
+    "near": 107602,
+    "deltaDominant": 89456,
+    "medianChangeM": 1.49,
+    "maxElevationM": 449.62
+  },
+  "phuket/pk071": {
+    "near": 91852,
+    "deltaDominant": 70536,
+    "medianChangeM": 2.2,
+    "maxElevationM": 442.0
+  },
+  "phuket/pk072": {
+    "near": 93478,
+    "deltaDominant": 65851,
+    "medianChangeM": 2.52,
+    "maxElevationM": 438.25
+  },
+  "phuket/pk073": {
+    "near": 97154,
+    "deltaDominant": 50044,
+    "medianChangeM": 8.99,
+    "maxElevationM": 507.0
+  },
+  "phuket/pk074": {
+    "near": 89083,
+    "deltaDominant": 76711,
+    "medianChangeM": 2.49,
+    "maxElevationM": 454.0
+  },
+  "phuket/pk075": {
+    "near": 83637,
+    "deltaDominant": 83569,
+    "medianChangeM": 1.96,
+    "maxElevationM": 463.88
+  },
+  "phuket/pk076": {
+    "near": 97802,
+    "deltaDominant": 96871,
+    "medianChangeM": 2.14,
+    "maxElevationM": 418.5
+  },
+  "phuket/pk077": {
+    "near": 102923,
+    "deltaDominant": 100988,
+    "medianChangeM": 2.25,
+    "maxElevationM": 489.0
+  },
+  "phuket/pk078": {
+    "near": 56072,
+    "deltaDominant": 9950,
+    "medianChangeM": 14.14,
+    "maxElevationM": 496.75
+  },
+  "phuket/pk079": {
+    "near": 100631,
+    "deltaDominant": 7257,
+    "medianChangeM": 2.43,
+    "maxElevationM": 409.88
+  },
+  "phuket/pk080": {
+    "near": 94225,
+    "deltaDominant": 82337,
+    "medianChangeM": 2.42,
+    "maxElevationM": 387.0
+  },
+  "phuket/pk081": {
+    "near": 102916,
+    "deltaDominant": 99447,
+    "medianChangeM": 3.43,
+    "maxElevationM": 362.75
+  },
+  "phuket/pk082": {
+    "near": 73006,
+    "deltaDominant": 41203,
+    "medianChangeM": 9.81,
+    "maxElevationM": 521.62
+  },
+  "phuket/pk083": {
+    "near": 108313,
+    "deltaDominant": 103028,
+    "medianChangeM": 2.35,
+    "maxElevationM": 530.62
+  },
+  "phuket/pk084": {
+    "near": 74300,
+    "deltaDominant": 26526,
+    "medianChangeM": 11.4,
+    "maxElevationM": 444.62
+  },
+  "phuket/pk085": {
+    "near": 99602,
+    "deltaDominant": 99194,
+    "medianChangeM": 1.57,
+    "maxElevationM": 465.0
+  },
+  "phuket/pk086": {
+    "near": 72934,
+    "deltaDominant": 33792,
+    "medianChangeM": 13.43,
+    "maxElevationM": 524.12
+  },
+  "phuket/pk087": {
+    "near": 66771,
+    "deltaDominant": 22938,
+    "medianChangeM": 6.99,
+    "maxElevationM": 375.12
+  },
+  "phuket/pk088": {
+    "near": 63754,
+    "deltaDominant": 63712,
+    "medianChangeM": 0.93,
+    "maxElevationM": 434.62
+  },
+  "phuket/pk089": {
+    "near": 95641,
+    "deltaDominant": 93116,
+    "medianChangeM": 1.85,
+    "maxElevationM": 427.88
+  },
+  "phuket/pk090": {
+    "near": 98248,
+    "deltaDominant": 96728,
+    "medianChangeM": 1.06,
+    "maxElevationM": 505.0
+  },
+  "phuket/pk091": {
+    "near": 71675,
+    "deltaDominant": 17484,
+    "medianChangeM": 4.07,
+    "maxElevationM": 492.25
+  },
+  "phuket/pk092": {
+    "near": 88637,
+    "deltaDominant": 72525,
+    "medianChangeM": 3.15,
+    "maxElevationM": 437.75
+  },
+  "phuket/pk093": {
+    "near": 148855,
+    "deltaDominant": 109623,
+    "medianChangeM": 3.34,
+    "maxElevationM": 469.25
+  },
+  "phuket/pk094": {
+    "near": 44024,
+    "deltaDominant": 30076,
+    "medianChangeM": 21.23,
+    "maxElevationM": 313.0
+  },
+  "phuket/pk095": {
+    "near": 174334,
+    "deltaDominant": 166673,
+    "medianChangeM": 3.48,
+    "maxElevationM": 261.75
+  },
+  "phuket/pk096": {
+    "near": 104997,
+    "deltaDominant": 103838,
+    "medianChangeM": 3.47,
+    "maxElevationM": 356.0
+  },
+  "phuket/pk097": {
+    "near": 171268,
+    "deltaDominant": 107939,
+    "medianChangeM": 1.58,
+    "maxElevationM": 425.25
+  },
+  "phuket/pk098": {
+    "near": 65883,
+    "deltaDominant": 57283,
+    "medianChangeM": 11.85,
+    "maxElevationM": 241.88
+  },
+  "phuket/pk099": {
+    "near": 119530,
+    "deltaDominant": 61354,
+    "medianChangeM": 2.85,
+    "maxElevationM": 517.75
+  },
+  "phuket/pk100": {
+    "near": 135218,
+    "deltaDominant": 95251,
+    "medianChangeM": 7.25,
+    "maxElevationM": 443.25
+  },
+  "phuket/pk101": {
+    "near": 101808,
+    "deltaDominant": 24197,
+    "medianChangeM": 3.01,
+    "maxElevationM": 525.12
+  },
+  "phuket/pk102": {
+    "near": 142317,
+    "deltaDominant": 139069,
+    "medianChangeM": 3.39,
+    "maxElevationM": 470.75
+  },
+  "phuket/pk103": {
+    "near": 105215,
+    "deltaDominant": 28066,
+    "medianChangeM": 2.93,
+    "maxElevationM": 431.12
+  },
+  "phuket/pk104": {
+    "near": 43063,
+    "deltaDominant": 38140,
+    "medianChangeM": 12.94,
+    "maxElevationM": 496.5
+  },
+  "phuket/pk105": {
+    "near": 81326,
+    "deltaDominant": 61199,
+    "medianChangeM": 7.86,
+    "maxElevationM": 428.12
+  },
+  "phuket/pk106": {
+    "near": 94574,
+    "deltaDominant": 64526,
+    "medianChangeM": 13.43,
+    "maxElevationM": 508.12
+  },
+  "phuket/pk107": {
+    "near": 159436,
+    "deltaDominant": 151577,
+    "medianChangeM": 1.03,
+    "maxElevationM": 351.12
+  },
+  "phuket/pk108": {
+    "near": 70933,
+    "deltaDominant": 63947,
+    "medianChangeM": 7.55,
+    "maxElevationM": 372.75
+  },
+  "phuket/pk109": {
+    "near": 85154,
+    "deltaDominant": 12364,
+    "medianChangeM": 4.07,
+    "maxElevationM": 315.62
+  },
+  "phuket/pk110": {
+    "near": 94504,
+    "deltaDominant": 86773,
+    "medianChangeM": 3.29,
+    "maxElevationM": 281.5
+  },
+  "phuket/pk111": {
+    "near": 94909,
+    "deltaDominant": 91831,
+    "medianChangeM": 4.21,
+    "maxElevationM": 422.62
+  },
+  "phuket/pk112": {
+    "near": 71870,
+    "deltaDominant": 68457,
+    "medianChangeM": 0.99,
+    "maxElevationM": 273.12
+  },
+  "phuket/pk113": {
+    "near": 120884,
+    "deltaDominant": 82054,
+    "medianChangeM": 7.42,
+    "maxElevationM": 298.62
+  },
+  "phuket/pk114": {
+    "near": 74305,
+    "deltaDominant": 70808,
+    "medianChangeM": 5.69,
+    "maxElevationM": 299.38
+  },
+  "phuket/pk115": {
+    "near": 93735,
+    "deltaDominant": 69140,
+    "medianChangeM": 3.45,
+    "maxElevationM": 233.62
+  },
+  "phuket/pk116": {
+    "near": 93935,
+    "deltaDominant": 90631,
+    "medianChangeM": 3.54,
+    "maxElevationM": 251.75
+  },
+  "phuket/pk117": {
+    "near": 93663,
+    "deltaDominant": 89322,
+    "medianChangeM": 4.18,
+    "maxElevationM": 304.88
+  },
+  "phuket/pk118": {
+    "near": 152955,
+    "deltaDominant": 148337,
+    "medianChangeM": 3.41,
+    "maxElevationM": 430.38
+  },
+  "phuket/pk119": {
+    "near": 77085,
+    "deltaDominant": 74657,
+    "medianChangeM": 3.76,
+    "maxElevationM": 277.25
+  },
+  "phuket/pk120": {
+    "near": 107446,
+    "deltaDominant": 102243,
+    "medianChangeM": 2.75,
+    "maxElevationM": 235.0
+  },
+  "phuket/pk121": {
+    "near": 76260,
+    "deltaDominant": 60778,
+    "medianChangeM": 3.08,
+    "maxElevationM": 430.88
+  },
+  "phuket/pk122": {
+    "near": 87756,
+    "deltaDominant": 40180,
+    "medianChangeM": 9.91,
+    "maxElevationM": 445.0
+  },
+  "phuket/pk123": {
+    "near": 17094,
+    "deltaDominant": 11452,
+    "medianChangeM": 3.96,
+    "maxElevationM": 354.88
+  },
+  "phuket/pk124": {
+    "near": 67146,
+    "deltaDominant": 14961,
+    "medianChangeM": 8.29,
+    "maxElevationM": 497.0
+  },
+  "phuket/pk125": {
+    "near": 24433,
+    "deltaDominant": 12453,
+    "medianChangeM": 10.7,
+    "maxElevationM": 406.12
+  },
+  "phuket/pk126": {
+    "near": 84030,
+    "deltaDominant": 82689,
+    "medianChangeM": 2.23,
+    "maxElevationM": 368.38
+  },
+  "phuket/pk127": {
+    "near": 98934,
+    "deltaDominant": 97051,
+    "medianChangeM": 1.74,
+    "maxElevationM": 431.0
+  },
+  "phuket/pk128": {
+    "near": 50933,
+    "deltaDominant": 25137,
+    "medianChangeM": 7.62,
+    "maxElevationM": 366.5
+  },
+  "phuket/pk129": {
+    "near": 100931,
+    "deltaDominant": 45297,
+    "medianChangeM": 2.29,
+    "maxElevationM": 305.38
+  },
+  "phuket/pk130": {
+    "near": 100407,
+    "deltaDominant": 95798,
+    "medianChangeM": 3.08,
+    "maxElevationM": 486.88
+  },
+  "phuket/pk131": {
+    "near": 95201,
+    "deltaDominant": 89087,
+    "medianChangeM": 5.74,
+    "maxElevationM": 531.25
+  },
+  "phuket/pk132": {
+    "near": 74532,
+    "deltaDominant": 69790,
+    "medianChangeM": 11.07,
+    "maxElevationM": 421.0
+  },
+  "phuket/pk133": {
+    "near": 91627,
+    "deltaDominant": 14468,
+    "medianChangeM": 3.2,
+    "maxElevationM": 416.0
+  },
+  "phuket/pk134": {
+    "near": 111711,
+    "deltaDominant": 94686,
+    "medianChangeM": 4.42,
+    "maxElevationM": 421.75
+  },
+  "phuket/pk135": {
+    "near": 52883,
+    "deltaDominant": 21325,
+    "medianChangeM": 11.53,
+    "maxElevationM": 503.38
+  },
+  "phuket/pk136": {
+    "near": 94531,
+    "deltaDominant": 72388,
+    "medianChangeM": 1.46,
+    "maxElevationM": 488.38
+  },
+  "phuket/pk137": {
+    "near": 57990,
+    "deltaDominant": 23608,
+    "medianChangeM": 9.87,
+    "maxElevationM": 525.62
+  },
+  "phuket/pk138": {
+    "near": 47140,
+    "deltaDominant": 43066,
+    "medianChangeM": 3.69,
+    "maxElevationM": 498.75
+  },
+  "phuket/pk139": {
+    "near": 80908,
+    "deltaDominant": 80251,
+    "medianChangeM": 4.31,
+    "maxElevationM": 350.38
+  },
+  "phuket/pk140": {
+    "near": 99113,
+    "deltaDominant": 83653,
+    "medianChangeM": 17.81,
+    "maxElevationM": 433.12
+  },
+  "phuket/pk141": {
+    "near": 93105,
+    "deltaDominant": 81813,
+    "medianChangeM": 4.5,
+    "maxElevationM": 278.38
+  },
+  "phuket/pk142": {
+    "near": 84139,
+    "deltaDominant": 14410,
+    "medianChangeM": 3.46,
+    "maxElevationM": 428.5
+  },
+  "phuket/pk143": {
+    "near": 62663,
+    "deltaDominant": 50169,
+    "medianChangeM": 5.68,
+    "maxElevationM": 463.62
+  },
+  "phuket/pk144": {
+    "near": 64044,
+    "deltaDominant": 44998,
+    "medianChangeM": 9.93,
+    "maxElevationM": 418.88
+  },
+  "phuket/pk145": {
+    "near": 81137,
+    "deltaDominant": 8508,
+    "medianChangeM": 1.84,
+    "maxElevationM": 435.38
+  },
+  "phuket/pk146": {
+    "near": 95371,
+    "deltaDominant": 84481,
+    "medianChangeM": 1.62,
+    "maxElevationM": 518.38
+  },
+  "phuket/pk147": {
+    "near": 43891,
+    "deltaDominant": 37496,
+    "medianChangeM": 13.76,
+    "maxElevationM": 416.0
+  },
+  "phuket/pk148": {
+    "near": 110020,
+    "deltaDominant": 95913,
+    "medianChangeM": 11.98,
+    "maxElevationM": 435.5
+  },
+  "phuket/pk149": {
+    "near": 156089,
+    "deltaDominant": 155389,
+    "medianChangeM": 2.17,
+    "maxElevationM": 440.62
+  },
+  "phuket/pk150": {
+    "near": 29239,
+    "deltaDominant": 22231,
+    "medianChangeM": 6.59,
+    "maxElevationM": 427.12
+  },
+  "phuket/pk151": {
+    "near": 160285,
+    "deltaDominant": 134474,
+    "medianChangeM": 1.76,
+    "maxElevationM": 508.5
+  },
+  "phuket/pk152": {
+    "near": 114093,
+    "deltaDominant": 94235,
+    "medianChangeM": 4.88,
+    "maxElevationM": 466.88
+  },
+  "phuket/pk153": {
+    "near": 82377,
+    "deltaDominant": 80591,
+    "medianChangeM": 3.61,
+    "maxElevationM": 429.88
+  },
+  "phuket/pk154": {
+    "near": 53152,
+    "deltaDominant": 48588,
+    "medianChangeM": 20.22,
+    "maxElevationM": 415.12
+  },
+  "phuket/pk155": {
+    "near": 116008,
+    "deltaDominant": 95843,
+    "medianChangeM": 3.01,
+    "maxElevationM": 441.62
+  },
+  "phuket/pk156": {
+    "near": 41661,
+    "deltaDominant": 14305,
+    "medianChangeM": 3.5,
+    "maxElevationM": 528.75
+  },
+  "phuket/pk157": {
+    "near": 74527,
+    "deltaDominant": 70989,
+    "medianChangeM": 4.18,
+    "maxElevationM": 481.12
+  },
+  "phuket/pk158": {
+    "near": 71592,
+    "deltaDominant": 58120,
+    "medianChangeM": 2.04,
+    "maxElevationM": 502.25
+  },
+  "phuket/pk159": {
+    "near": 101774,
+    "deltaDominant": 58129,
+    "medianChangeM": 7.21,
+    "maxElevationM": 443.88
+  },
+  "phuket/pk160": {
+    "near": 94723,
+    "deltaDominant": 85722,
+    "medianChangeM": 4.5,
+    "maxElevationM": 494.75
+  },
+  "phuket/pk161": {
+    "near": 94690,
+    "deltaDominant": 84981,
+    "medianChangeM": 1.18,
+    "maxElevationM": 497.75
+  },
+  "phuket/pk162": {
+    "near": 104245,
+    "deltaDominant": 81533,
+    "medianChangeM": 0.88,
+    "maxElevationM": 476.62
+  },
+  "phuket/pk163": {
+    "near": 95004,
+    "deltaDominant": 31423,
+    "medianChangeM": 7.63,
+    "maxElevationM": 431.62
+  },
+  "phuket/pk164": {
+    "near": 93949,
+    "deltaDominant": 54299,
+    "medianChangeM": 3.48,
+    "maxElevationM": 513.12
+  },
+  "phuket/pk165": {
+    "near": 81678,
+    "deltaDominant": 81621,
+    "medianChangeM": 1.65,
+    "maxElevationM": 512.12
+  },
+  "phuket/pk166": {
+    "near": 95189,
+    "deltaDominant": 83265,
+    "medianChangeM": 5.09,
+    "maxElevationM": 471.75
+  },
+  "phuket/pk167": {
+    "near": 95005,
+    "deltaDominant": 82632,
+    "medianChangeM": 2.77,
+    "maxElevationM": 435.5
+  },
+  "phuket/pk168": {
+    "near": 114185,
+    "deltaDominant": 12199,
+    "medianChangeM": 8.58,
+    "maxElevationM": 509.38
+  },
+  "phuket/pk169": {
+    "near": 93974,
+    "deltaDominant": 78078,
+    "medianChangeM": 1.75,
+    "maxElevationM": 438.62
+  },
+  "phuket/pk170": {
+    "near": 104815,
+    "deltaDominant": 26464,
+    "medianChangeM": 10.56,
+    "maxElevationM": 488.38
+  },
+  "phuket/pk171": {
+    "near": 82025,
+    "deltaDominant": 76982,
+    "medianChangeM": 8.09,
+    "maxElevationM": 415.88
+  },
+  "phuket/pk172": {
+    "near": 144252,
+    "deltaDominant": 13796,
+    "medianChangeM": 2.72,
+    "maxElevationM": 427.38
+  },
+  "phuket/pk173": {
+    "near": 84555,
+    "deltaDominant": 83821,
+    "medianChangeM": 3.02,
+    "maxElevationM": 468.12
+  },
+  "phuket/pk174": {
+    "near": 100710,
+    "deltaDominant": 89252,
+    "medianChangeM": 3.17,
+    "maxElevationM": 432.12
+  },
+  "phuket/pk175": {
+    "near": 89547,
+    "deltaDominant": 80775,
+    "medianChangeM": 2.93,
+    "maxElevationM": 424.5
+  },
+  "phuket/pk176": {
+    "near": 116911,
+    "deltaDominant": 101353,
+    "medianChangeM": 2.28,
+    "maxElevationM": 373.62
+  },
+  "phuket/pk177": {
+    "near": 27577,
+    "deltaDominant": 24833,
+    "medianChangeM": 18.17,
+    "maxElevationM": 423.0
+  },
+  "phuket/pk178": {
+    "near": 90697,
+    "deltaDominant": 89473,
+    "medianChangeM": 1.93,
+    "maxElevationM": 488.38
+  },
+  "phuket/pk179": {
+    "near": 87624,
+    "deltaDominant": 11035,
+    "medianChangeM": 3.32,
+    "maxElevationM": 419.0
+  },
+  "phuket/pk180": {
+    "near": 106080,
+    "deltaDominant": 91652,
+    "medianChangeM": 3.17,
+    "maxElevationM": 530.62
+  },
+  "phuket/pk181": {
+    "near": 91459,
+    "deltaDominant": 6110,
+    "medianChangeM": 18.28,
+    "maxElevationM": 505.12
+  },
+  "phuket/pk182": {
+    "near": 116572,
+    "deltaDominant": 72770,
+    "medianChangeM": 3.2,
+    "maxElevationM": 504.12
+  },
+  "phuket/pk183": {
+    "near": 96246,
+    "deltaDominant": 12627,
+    "medianChangeM": 2.7,
+    "maxElevationM": 459.38
+  },
+  "phuket/pk184": {
+    "near": 109550,
+    "deltaDominant": 92742,
+    "medianChangeM": 2.54,
+    "maxElevationM": 514.0
+  },
+  "phuket/pk185": {
+    "near": 100067,
+    "deltaDominant": 77995,
+    "medianChangeM": 2.47,
+    "maxElevationM": 358.25
+  },
+  "phuket/pk186": {
+    "near": 93613,
+    "deltaDominant": 80536,
+    "medianChangeM": 2.53,
+    "maxElevationM": 344.88
+  },
+  "phuket/pk187": {
+    "near": 93260,
+    "deltaDominant": 81417,
+    "medianChangeM": 2.41,
+    "maxElevationM": 422.88
+  },
+  "phuket/pk188": {
+    "near": 94627,
+    "deltaDominant": 88693,
+    "medianChangeM": 1.26,
+    "maxElevationM": 385.0
+  },
+  "phuket/pk189": {
+    "near": 109890,
+    "deltaDominant": 31358,
+    "medianChangeM": 11.32,
+    "maxElevationM": 518.25
+  },
+  "phuket/pk190": {
+    "near": 83670,
+    "deltaDominant": 77077,
+    "medianChangeM": 1.2,
+    "maxElevationM": 427.38
+  },
+  "phuket/pk191": {
+    "near": 128111,
+    "deltaDominant": 35550,
+    "medianChangeM": 4.75,
+    "maxElevationM": 431.0
+  },
+  "phuket/pk192": {
+    "near": 51831,
+    "deltaDominant": 29554,
+    "medianChangeM": 11.99,
+    "maxElevationM": 531.12
+  },
+  "phuket/pk193": {
+    "near": 73429,
+    "deltaDominant": 56606,
+    "medianChangeM": 20.35,
+    "maxElevationM": 487.88
+  },
+  "phuket/pk194": {
+    "near": 87949,
+    "deltaDominant": 87043,
+    "medianChangeM": 0.95,
+    "maxElevationM": 444.38
+  },
+  "phuket/pk195": {
+    "near": 94118,
+    "deltaDominant": 92919,
+    "medianChangeM": 1.42,
+    "maxElevationM": 318.5
+  },
+  "phuket/pk196": {
+    "near": 110139,
+    "deltaDominant": 20983,
+    "medianChangeM": 7.36,
+    "maxElevationM": 430.62
+  },
+  "phuket/pk197": {
+    "near": 85754,
+    "deltaDominant": 36298,
+    "medianChangeM": 3.25,
+    "maxElevationM": 518.0
+  },
+  "phuket/pk198": {
+    "near": 131796,
+    "deltaDominant": 50130,
+    "medianChangeM": 2.87,
+    "maxElevationM": 508.38
+  },
+  "phuket/pk199": {
+    "near": 96934,
+    "deltaDominant": 91181,
+    "medianChangeM": 3.93,
+    "maxElevationM": 518.75
+  },
+  "phuket/pk200": {
+    "near": 99611,
+    "deltaDominant": 94314,
+    "medianChangeM": 1.89,
+    "maxElevationM": 494.88
+  },
+  "phuket/pk201": {
+    "near": 98581,
+    "deltaDominant": 97537,
+    "medianChangeM": 1.96,
+    "maxElevationM": 375.62
+  },
+  "phuket/pk202": {
+    "near": 130130,
+    "deltaDominant": 122860,
+    "medianChangeM": 2.27,
+    "maxElevationM": 357.5
+  },
+  "phuket/pk203": {
+    "near": 90080,
+    "deltaDominant": 24811,
+    "medianChangeM": 3.72,
+    "maxElevationM": 392.38
+  },
+  "phuket/pk204": {
+    "near": 98181,
+    "deltaDominant": 97940,
+    "medianChangeM": 0.93,
+    "maxElevationM": 502.25
+  },
+  "phuket/pk205": {
+    "near": 171980,
+    "deltaDominant": 158884,
+    "medianChangeM": 1.83,
+    "maxElevationM": 453.5
+  },
+  "phuket/pk206": {
+    "near": 53876,
+    "deltaDominant": 45023,
+    "medianChangeM": 16.31,
+    "maxElevationM": 258.62
+  },
+  "phuket/pk207": {
+    "near": 114520,
+    "deltaDominant": 69152,
+    "medianChangeM": 9.92,
+    "maxElevationM": 441.88
+  },
+  "phuket/pk208": {
+    "near": 121867,
+    "deltaDominant": 116720,
+    "medianChangeM": 3.41,
+    "maxElevationM": 306.75
+  },
+  "phuket/pk209": {
+    "near": 95593,
+    "deltaDominant": 82328,
+    "medianChangeM": 10.17,
+    "maxElevationM": 352.75
+  },
+  "phuket/pk210": {
+    "near": 75817,
+    "deltaDominant": 52996,
+    "medianChangeM": 11.69,
+    "maxElevationM": 491.38
+  },
+  "phuket/pk211": {
+    "near": 94672,
+    "deltaDominant": 93915,
+    "medianChangeM": 1.32,
+    "maxElevationM": 471.0
+  },
+  "phuket/pk212": {
+    "near": 107066,
+    "deltaDominant": 98199,
+    "medianChangeM": 3.26,
+    "maxElevationM": 481.38
+  },
+  "phuket/pk213": {
+    "near": 97553,
+    "deltaDominant": 92900,
+    "medianChangeM": 3.73,
+    "maxElevationM": 362.5
+  },
+  "phuket/pk214": {
+    "near": 120068,
+    "deltaDominant": 28510,
+    "medianChangeM": 4.56,
+    "maxElevationM": 364.12
+  },
+  "phuket/pk215": {
+    "near": 84263,
+    "deltaDominant": 75134,
+    "medianChangeM": 9.7,
+    "maxElevationM": 349.5
+  },
+  "phuket/pk216": {
+    "near": 117363,
+    "deltaDominant": 63750,
+    "medianChangeM": 2.83,
+    "maxElevationM": 428.62
+  },
+  "phuket/pk217": {
+    "near": 86109,
+    "deltaDominant": 83890,
+    "medianChangeM": 2.15,
+    "maxElevationM": 341.75
+  },
+  "phuket/pk218": {
+    "near": 92308,
+    "deltaDominant": 90232,
+    "medianChangeM": 0.88,
+    "maxElevationM": 449.88
+  },
+  "phuket/pk219": {
+    "near": 89620,
+    "deltaDominant": 78466,
+    "medianChangeM": 7.51,
+    "maxElevationM": 326.62
+  },
+  "phuket/pk220": {
+    "near": 103910,
+    "deltaDominant": 83339,
+    "medianChangeM": 2.36,
+    "maxElevationM": 418.25
+  },
+  "phuket/pk221": {
+    "near": 81752,
+    "deltaDominant": 68043,
+    "medianChangeM": 11.63,
+    "maxElevationM": 500.12
+  },
+  "phuket/pk222": {
+    "near": 126354,
+    "deltaDominant": 73893,
+    "medianChangeM": 15.07,
+    "maxElevationM": 486.5
+  },
+  "phuket/pk223": {
+    "near": 132407,
+    "deltaDominant": 87772,
+    "medianChangeM": 4.88,
+    "maxElevationM": 516.38
+  },
+  "phuket/pk224": {
+    "near": 52024,
+    "deltaDominant": 49289,
+    "medianChangeM": 0.8,
+    "maxElevationM": 330.62
+  },
+  "phuket/pk225": {
+    "near": 109883,
+    "deltaDominant": 85347,
+    "medianChangeM": 4.13,
+    "maxElevationM": 482.75
+  },
+  "phuket/pk226": {
+    "near": 146784,
+    "deltaDominant": 119186,
+    "medianChangeM": 3.07,
+    "maxElevationM": 330.75
+  },
+  "phuket/pk227": {
+    "near": 85691,
+    "deltaDominant": 84982,
+    "medianChangeM": 3.36,
+    "maxElevationM": 491.5
+  },
+  "phuket/pk228": {
+    "near": 118428,
+    "deltaDominant": 45867,
+    "medianChangeM": 5.02,
+    "maxElevationM": 500.25
+  },
+  "phuket/pk229": {
+    "near": 99015,
+    "deltaDominant": 64953,
+    "medianChangeM": 1.75,
+    "maxElevationM": 531.0
+  },
+  "phuket/pk230": {
+    "near": 84924,
+    "deltaDominant": 15152,
+    "medianChangeM": 3.6,
+    "maxElevationM": 519.62
+  },
+  "phuket/pk231": {
+    "near": 138312,
+    "deltaDominant": 137485,
+    "medianChangeM": 1.2,
+    "maxElevationM": 434.38
+  },
+  "phuket/pk232": {
+    "near": 104165,
+    "deltaDominant": 69027,
+    "medianChangeM": 3.95,
+    "maxElevationM": 421.0
+  },
+  "phuket/pk233": {
+    "near": 87165,
+    "deltaDominant": 28707,
+    "medianChangeM": 2.49,
+    "maxElevationM": 519.75
+  },
+  "phuket/pk234": {
+    "near": 62939,
+    "deltaDominant": 59853,
+    "medianChangeM": 4.42,
+    "maxElevationM": 425.88
+  },
+  "phuket/pk235": {
+    "near": 74797,
+    "deltaDominant": 70525,
+    "medianChangeM": 12.21,
+    "maxElevationM": 493.25
+  },
+  "phuket/pk236": {
+    "near": 87999,
+    "deltaDominant": 40302,
+    "medianChangeM": 8.59,
+    "maxElevationM": 372.88
+  },
+  "phuket/pk237": {
+    "near": 98650,
+    "deltaDominant": 58274,
+    "medianChangeM": 15.1,
+    "maxElevationM": 403.62
+  },
+  "phuket/pk238": {
+    "near": 68726,
+    "deltaDominant": 57379,
+    "medianChangeM": 3.37,
+    "maxElevationM": 225.88
+  },
+  "phuket/pk239": {
+    "near": 86012,
+    "deltaDominant": 78761,
+    "medianChangeM": 3.2,
+    "maxElevationM": 503.88
+  },
+  "phuket/pk240": {
+    "near": 122256,
+    "deltaDominant": 75710,
+    "medianChangeM": 4.87,
+    "maxElevationM": 369.25
+  },
+  "phuket/pk241": {
+    "near": 93361,
+    "deltaDominant": 17396,
+    "medianChangeM": 2.02,
+    "maxElevationM": 441.75
+  },
+  "phuket/pk242": {
+    "near": 93457,
+    "deltaDominant": 74031,
+    "medianChangeM": 1.62,
+    "maxElevationM": 456.25
+  },
+  "phuket/pk243": {
+    "near": 110323,
+    "deltaDominant": 44061,
+    "medianChangeM": 5.32,
+    "maxElevationM": 419.88
+  },
+  "phuket/pk244": {
+    "near": 82717,
+    "deltaDominant": 54264,
+    "medianChangeM": 17.78,
+    "maxElevationM": 423.12
+  },
+  "phuket/pk245": {
+    "near": 83274,
+    "deltaDominant": 76874,
+    "medianChangeM": 8.78,
+    "maxElevationM": 423.38
+  },
+  "phuket/pk246": {
+    "near": 105692,
+    "deltaDominant": 91257,
+    "medianChangeM": 2.74,
+    "maxElevationM": 494.0
+  },
+  "phuket/pk247": {
+    "near": 97550,
+    "deltaDominant": 73736,
+    "medianChangeM": 4.38,
+    "maxElevationM": 415.12
+  },
+  "phuket/pk248": {
+    "near": 104481,
+    "deltaDominant": 101222,
+    "medianChangeM": 4.62,
+    "maxElevationM": 389.75
+  },
+  "phuket/pk249": {
+    "near": 106484,
+    "deltaDominant": 60169,
+    "medianChangeM": 8.9,
+    "maxElevationM": 340.88
+  },
+  "phuket/pk250": {
+    "near": 151434,
+    "deltaDominant": 146311,
+    "medianChangeM": 2.43,
+    "maxElevationM": 435.62
+  },
+  "phuket/pk251": {
+    "near": 101874,
+    "deltaDominant": 96727,
+    "medianChangeM": 7.15,
+    "maxElevationM": 351.62
+  },
+  "phuket/pk252": {
+    "near": 75677,
+    "deltaDominant": 47312,
+    "medianChangeM": 10.58,
+    "maxElevationM": 373.38
+  },
+  "phuket/pk253": {
+    "near": 84472,
+    "deltaDominant": 77525,
+    "medianChangeM": 4.74,
+    "maxElevationM": 425.0
+  },
+  "phuket/pk254": {
+    "near": 90383,
+    "deltaDominant": 84884,
+    "medianChangeM": 12.52,
+    "maxElevationM": 344.62
+  },
+  "phuket/pk255": {
+    "near": 126071,
+    "deltaDominant": 117937,
+    "medianChangeM": 3.78,
+    "maxElevationM": 260.0
+  },
+  "phuket/pk256": {
+    "near": 95866,
+    "deltaDominant": 90376,
+    "medianChangeM": 3.02,
+    "maxElevationM": 288.62
+  },
+  "phuket/pk257": {
+    "near": 112527,
+    "deltaDominant": 28939,
+    "medianChangeM": 8.66,
+    "maxElevationM": 371.12
+  },
+  "phuket/pk258": {
+    "near": 54867,
+    "deltaDominant": 33905,
+    "medianChangeM": 6.9,
+    "maxElevationM": 362.38
+  },
+  "phuket/pk259": {
+    "near": 111745,
+    "deltaDominant": 86185,
+    "medianChangeM": 8.61,
+    "maxElevationM": 431.75
+  },
+  "phuket/pk260": {
+    "near": 72145,
+    "deltaDominant": 63139,
+    "medianChangeM": 13.03,
+    "maxElevationM": 419.12
+  },
+  "phuket/pk261": {
+    "near": 104265,
+    "deltaDominant": 90085,
+    "medianChangeM": 3.17,
+    "maxElevationM": 430.5
+  },
+  "phuket/pk262": {
+    "near": 91252,
+    "deltaDominant": 89712,
+    "medianChangeM": 3.85,
+    "maxElevationM": 441.88
+  },
+  "phuket/pk263": {
+    "near": 93144,
+    "deltaDominant": 90816,
+    "medianChangeM": 6.15,
+    "maxElevationM": 334.12
+  },
+  "phuket/pk264": {
+    "near": 86328,
+    "deltaDominant": 26566,
+    "medianChangeM": 5.09,
+    "maxElevationM": 423.12
+  },
+  "phuket/pk265": {
+    "near": 91951,
+    "deltaDominant": 6951,
+    "medianChangeM": 3.29,
+    "maxElevationM": 310.25
+  },
+  "phuket/pk266": {
+    "near": 84791,
+    "deltaDominant": 72316,
+    "medianChangeM": 11.21,
+    "maxElevationM": 440.62
+  },
+  "phuket/pk267": {
+    "near": 73217,
+    "deltaDominant": 14376,
+    "medianChangeM": 2.19,
+    "maxElevationM": 317.38
+  },
+  "phuket/pk268": {
+    "near": 175499,
+    "deltaDominant": 144338,
+    "medianChangeM": 3.27,
+    "maxElevationM": 441.88
+  },
+  "phuket/pk269": {
+    "near": 83782,
+    "deltaDominant": 46598,
+    "medianChangeM": 6.16,
+    "maxElevationM": 417.12
+  },
+  "phuket/pk270": {
+    "near": 107903,
+    "deltaDominant": 105972,
+    "medianChangeM": 2.86,
+    "maxElevationM": 350.12
+  },
+  "phuket/pk271": {
+    "near": 88996,
+    "deltaDominant": 81530,
+    "medianChangeM": 2.77,
+    "maxElevationM": 307.12
+  },
+  "phuket/pk272": {
+    "near": 90750,
+    "deltaDominant": 87612,
+    "medianChangeM": 3.18,
+    "maxElevationM": 244.88
+  },
+  "phuket/pk273": {
+    "near": 128565,
+    "deltaDominant": 80087,
+    "medianChangeM": 3.56,
+    "maxElevationM": 416.75
+  },
+  "phuket/pk274": {
+    "near": 87914,
+    "deltaDominant": 80190,
+    "medianChangeM": 7.73,
+    "maxElevationM": 417.75
+  },
+  "phuket/pk275": {
+    "near": 75659,
+    "deltaDominant": 9546,
+    "medianChangeM": 4.72,
+    "maxElevationM": 400.38
+  },
+  "phuket/pk276": {
+    "near": 122230,
+    "deltaDominant": 88105,
+    "medianChangeM": 2.27,
+    "maxElevationM": 499.25
+  },
+  "phuket/pk277": {
+    "near": 119352,
+    "deltaDominant": 32813,
+    "medianChangeM": 2.7,
+    "maxElevationM": 389.62
+  },
+  "phuket/pk278": {
+    "near": 166701,
+    "deltaDominant": 166226,
+    "medianChangeM": 1.38,
+    "maxElevationM": 344.62
+  },
+  "phuket/pk279": {
+    "near": 146640,
+    "deltaDominant": 144782,
+    "medianChangeM": 3.48,
+    "maxElevationM": 483.25
+  },
+  "phuket/pk280": {
+    "near": 175591,
+    "deltaDominant": 174612,
+    "medianChangeM": 1.38,
+    "maxElevationM": 338.75
+  },
+  "phuket/pk281": {
+    "near": 93758,
+    "deltaDominant": 64611,
+    "medianChangeM": 3.53,
+    "maxElevationM": 269.38
+  },
+  "phuket/pk282": {
+    "near": 93816,
+    "deltaDominant": 87450,
+    "medianChangeM": 2.43,
+    "maxElevationM": 226.38
+  },
+  "phuket/pk283": {
+    "near": 93746,
+    "deltaDominant": 90629,
+    "medianChangeM": 2.92,
+    "maxElevationM": 248.12
+  },
+  "phuket/pk284": {
+    "near": 93989,
+    "deltaDominant": 90059,
+    "medianChangeM": 3.29,
+    "maxElevationM": 232.25
+  },
+  "phuket/pk285": {
+    "near": 93826,
+    "deltaDominant": 87665,
+    "medianChangeM": 3.36,
+    "maxElevationM": 305.75
+  },
+  "phuket/pk286": {
+    "near": 95099,
+    "deltaDominant": 66491,
+    "medianChangeM": 5.85,
+    "maxElevationM": 495.75
+  },
+  "phuket/pk287": {
+    "near": 96610,
+    "deltaDominant": 84775,
+    "medianChangeM": 1.93,
+    "maxElevationM": 314.75
+  },
+  "phuket/pk288": {
+    "near": 35698,
+    "deltaDominant": 33838,
+    "medianChangeM": 3.06,
+    "maxElevationM": 408.75
+  },
+  "phuket/pk289": {
+    "near": 93495,
+    "deltaDominant": 92401,
+    "medianChangeM": 1.54,
+    "maxElevationM": 417.38
+  },
+  "phuket/pk290": {
+    "near": 98398,
+    "deltaDominant": 92868,
+    "medianChangeM": 4.59,
+    "maxElevationM": 523.0
+  },
+  "phuket/pk291": {
+    "near": 102395,
+    "deltaDominant": 15214,
+    "medianChangeM": 6.25,
+    "maxElevationM": 505.5
+  },
+  "phuket/pk292": {
+    "near": 88844,
+    "deltaDominant": 14176,
+    "medianChangeM": 2.85,
+    "maxElevationM": 315.0
+  },
+  "phuket/pk293": {
+    "near": 95896,
+    "deltaDominant": 74978,
+    "medianChangeM": 2.51,
+    "maxElevationM": 465.88
+  },
+  "phuket/pk294": {
+    "near": 127628,
+    "deltaDominant": 121774,
+    "medianChangeM": 3.98,
+    "maxElevationM": 416.62
+  },
+  "phuket/pk295": {
+    "near": 94630,
+    "deltaDominant": 81475,
+    "medianChangeM": 1.21,
+    "maxElevationM": 502.5
+  },
+  "phuket/pk296": {
+    "near": 89838,
+    "deltaDominant": 42384,
+    "medianChangeM": 9.52,
+    "maxElevationM": 456.5
+  },
+  "phuket/pk297": {
+    "near": 83660,
+    "deltaDominant": 25282,
+    "medianChangeM": 10.41,
+    "maxElevationM": 529.12
+  },
+  "phuket/pk298": {
+    "near": 176797,
+    "deltaDominant": 96400,
+    "medianChangeM": 1.87,
+    "maxElevationM": 426.88
+  },
+  "phuket/pk299": {
+    "near": 140666,
+    "deltaDominant": 118031,
+    "medianChangeM": 1.02,
+    "maxElevationM": 420.75
+  },
+  "phuket/pk300": {
+    "near": 49804,
+    "deltaDominant": 8803,
+    "medianChangeM": 3.76,
+    "maxElevationM": 423.5
+  },
+  "phuket/pk301": {
+    "near": 47680,
+    "deltaDominant": 41155,
+    "medianChangeM": 18.36,
+    "maxElevationM": 421.0
+  },
+  "phuket/pk302": {
+    "near": 91662,
+    "deltaDominant": 87817,
+    "medianChangeM": 3.38,
+    "maxElevationM": 269.38
+  },
+  "phuket/pk303": {
+    "near": 76349,
+    "deltaDominant": 14874,
+    "medianChangeM": 3.27,
+    "maxElevationM": 517.5
+  },
+  "phuket/pk304": {
+    "near": 90928,
+    "deltaDominant": 16666,
+    "medianChangeM": 4.54,
+    "maxElevationM": 434.25
+  },
+  "phuket/pk305": {
+    "near": 91575,
+    "deltaDominant": 21865,
+    "medianChangeM": 11.0,
+    "maxElevationM": 520.25
+  },
+  "phuket/pk306": {
+    "near": 106043,
+    "deltaDominant": 97306,
+    "medianChangeM": 9.64,
+    "maxElevationM": 384.62
+  },
+  "phuket/pk307": {
+    "near": 81682,
+    "deltaDominant": 26778,
+    "medianChangeM": 8.61,
+    "maxElevationM": 510.38
+  },
+  "phuket/pk308": {
+    "near": 105579,
+    "deltaDominant": 98669,
+    "medianChangeM": 3.51,
+    "maxElevationM": 447.38
+  },
+  "phuket/pk309": {
+    "near": 113122,
+    "deltaDominant": 74337,
+    "medianChangeM": 3.14,
+    "maxElevationM": 466.75
+  },
+  "phuket/pk310": {
+    "near": 99908,
+    "deltaDominant": 99197,
+    "medianChangeM": 4.32,
+    "maxElevationM": 310.5
+  },
+  "phuket/pk311": {
+    "near": 106846,
+    "deltaDominant": 15338,
+    "medianChangeM": 3.31,
+    "maxElevationM": 411.25
+  },
+  "phuket/pk312": {
+    "near": 84005,
+    "deltaDominant": 66068,
+    "medianChangeM": 21.48,
+    "maxElevationM": 526.38
+  },
+  "phuket/pk313": {
+    "near": 93923,
+    "deltaDominant": 64217,
+    "medianChangeM": 18.83,
+    "maxElevationM": 423.5
+  },
+  "phuket/pk314": {
+    "near": 98964,
+    "deltaDominant": 88375,
+    "medianChangeM": 17.42,
+    "maxElevationM": 423.0
+  },
+  "phuket/pk315": {
+    "near": 93727,
+    "deltaDominant": 62972,
+    "medianChangeM": 2.31,
+    "maxElevationM": 507.75
+  },
+  "phuket/pk316": {
+    "near": 95312,
+    "deltaDominant": 90448,
+    "medianChangeM": 2.04,
+    "maxElevationM": 531.12
+  },
+  "phuket/pk317": {
+    "near": 97673,
+    "deltaDominant": 82380,
+    "medianChangeM": 2.94,
+    "maxElevationM": 310.25
+  },
+  "phuket/pk318": {
+    "near": 86731,
+    "deltaDominant": 64336,
+    "medianChangeM": 4.6,
+    "maxElevationM": 473.88
+  }
+}

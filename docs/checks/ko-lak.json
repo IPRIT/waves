@@ -1,0 +1,110 @@
+{
+  "site": "Ko Lak, Gulf of Thailand",
+  "station": 328,
+  "model": "kolak",
+  "units": "metres",
+  "source": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_fast.csv?time,sea_level,station_name,uhslc_id&uhslc_id=328&time%3E=2024-01-01T00:00:00Z&time%3C2026-01-01T00:00:00Z",
+  "sha256": "b872015f1fb1d73212c084623b6b78216805f3dddac42fc4289cdfb60d9dabed",
+  "trainingHours": 8770,
+  "datumOffsetM": 1.10496,
+  "testYear": 2025,
+  "coverage": 0.74989,
+  "raw": {
+    "hours": 6569,
+    "mae": 1.09927,
+    "bias": -1.09925,
+    "rmse": 1.10745,
+    "p90": 1.26613
+  },
+  "adjusted": {
+    "hours": 6569,
+    "mae": 0.10262,
+    "bias": 0.00571,
+    "rmse": 0.13459,
+    "p90": 0.21436
+  },
+  "identicalHours": {
+    "adjusted": {
+      "hours": 6544,
+      "mae": 0.10267,
+      "bias": 0.00602,
+      "rmse": 0.13468,
+      "p90": 0.21462
+    },
+    "persistence25h": {
+      "hours": 6544,
+      "mae": 0.14698,
+      "bias": 0.00147,
+      "rmse": 0.1883,
+      "p90": 0.3
+    }
+  },
+  "byMonth": {
+    "2025-01": {
+      "hours": 744,
+      "mae": 0.11791,
+      "bias": -0.02986,
+      "rmse": 0.14743,
+      "p90": 0.243
+    },
+    "2025-02": {
+      "hours": 672,
+      "mae": 0.10371,
+      "bias": 0.05302,
+      "rmse": 0.12667,
+      "p90": 0.21578
+    },
+    "2025-03": {
+      "hours": 744,
+      "mae": 0.12276,
+      "bias": 0.05069,
+      "rmse": 0.15283,
+      "p90": 0.26606
+    },
+    "2025-04": {
+      "hours": 720,
+      "mae": 0.1414,
+      "bias": 0.05427,
+      "rmse": 0.19953,
+      "p90": 0.24885
+    },
+    "2025-05": {
+      "hours": 744,
+      "mae": 0.07175,
+      "bias": 0.01366,
+      "rmse": 0.08919,
+      "p90": 0.15201
+    },
+    "2025-06": {
+      "hours": 720,
+      "mae": 0.08498,
+      "bias": 0.03964,
+      "rmse": 0.10935,
+      "p90": 0.17961
+    },
+    "2025-07": {
+      "hours": 744,
+      "mae": 0.07416,
+      "bias": -0.04016,
+      "rmse": 0.08989,
+      "p90": 0.1396
+    },
+    "2025-08": {
+      "hours": 744,
+      "mae": 0.08502,
+      "bias": 0.00653,
+      "rmse": 0.10372,
+      "p90": 0.167
+    },
+    "2025-09": null,
+    "2025-10": null,
+    "2025-11": null,
+    "2025-12": {
+      "hours": 737,
+      "mae": 0.12283,
+      "bias": -0.09006,
+      "rmse": 0.15392,
+      "p90": 0.26156
+    }
+  }
+}

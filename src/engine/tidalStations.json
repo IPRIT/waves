@@ -1,0 +1,614 @@
+{
+  "phuket_west": {
+    "id": "phuket_west",
+    "code": "TN",
+    "nameRu": "Ко Тапхао Ной, Пхукет",
+    "meanLevelM": 2.0351,
+    "refMinM": 0.7,
+    "refMaxM": 3.4,
+    "regime": "semidiurnal",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.78711,
+        "phaseLagDeg": 99.817
+      },
+      "S2": {
+        "amplitudeM": 0.40188,
+        "phaseLagDeg": 135.2511
+      },
+      "N2": {
+        "amplitudeM": 0.15164,
+        "phaseLagDeg": 94.6149
+      },
+      "K2": {
+        "amplitudeM": 0.11365,
+        "phaseLagDeg": 130.3976
+      },
+      "K1": {
+        "amplitudeM": 0.1306,
+        "phaseLagDeg": 224.3442
+      },
+      "O1": {
+        "amplitudeM": 0.04764,
+        "phaseLagDeg": 190.7284
+      },
+      "P1": {
+        "amplitudeM": 0.03997,
+        "phaseLagDeg": 228.7442
+      },
+      "Q1": {
+        "amplitudeM": 0.00713,
+        "phaseLagDeg": 118.393
+      }
+    },
+    "seasonal": [
+      -0.068922,
+      -0.050676,
+      0.0057,
+      -0.077721
+    ],
+    "validationMaeM": 0.0466,
+    "validationP90M": 0.0967
+  },
+  "khaolak": {
+    "id": "khaolak",
+    "code": "TM",
+    "nameRu": "Ао Тап Ламу",
+    "meanLevelM": 1.976,
+    "refMinM": 0.8,
+    "refMaxM": 3.3,
+    "regime": "semidiurnal",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.73234,
+        "phaseLagDeg": 90.3183
+      },
+      "S2": {
+        "amplitudeM": 0.35501,
+        "phaseLagDeg": 125.7515
+      },
+      "N2": {
+        "amplitudeM": 0.14418,
+        "phaseLagDeg": 84.458
+      },
+      "K2": {
+        "amplitudeM": 0.0982,
+        "phaseLagDeg": 121.6184
+      },
+      "K1": {
+        "amplitudeM": 0.11999,
+        "phaseLagDeg": 222.8591
+      },
+      "O1": {
+        "amplitudeM": 0.04503,
+        "phaseLagDeg": 193.777
+      },
+      "P1": {
+        "amplitudeM": 0.03482,
+        "phaseLagDeg": 218.7534
+      },
+      "Q1": {
+        "amplitudeM": 0.00525,
+        "phaseLagDeg": 127.751
+      }
+    },
+    "seasonal": [
+      -0.055111,
+      -0.052741,
+      0.012062,
+      -0.027699
+    ],
+    "validationMaeM": 0.0493,
+    "validationP90M": 0.1007
+  },
+  "lipe": {
+    "id": "lipe",
+    "code": "TT",
+    "nameRu": "Ко Тарутао",
+    "meanLevelM": 1.7249,
+    "refMinM": 0.3,
+    "refMaxM": 3.1,
+    "regime": "semidiurnal",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.78254,
+        "phaseLagDeg": 112.2634
+      },
+      "S2": {
+        "amplitudeM": 0.42302,
+        "phaseLagDeg": 150.908
+      },
+      "N2": {
+        "amplitudeM": 0.14247,
+        "phaseLagDeg": 110.0734
+      },
+      "K2": {
+        "amplitudeM": 0.12021,
+        "phaseLagDeg": 146.1121
+      },
+      "K1": {
+        "amplitudeM": 0.15235,
+        "phaseLagDeg": 232.1604
+      },
+      "O1": {
+        "amplitudeM": 0.0536,
+        "phaseLagDeg": 188.807
+      },
+      "P1": {
+        "amplitudeM": 0.04418,
+        "phaseLagDeg": 236.2692
+      },
+      "Q1": {
+        "amplitudeM": 0.00694,
+        "phaseLagDeg": 141.4111
+      }
+    },
+    "seasonal": [
+      -0.120538,
+      -0.086719,
+      -0.007603,
+      -0.087388
+    ],
+    "validationMaeM": 0.0582,
+    "validationP90M": 0.1187
+  },
+  "krabi": {
+    "id": "krabi",
+    "code": "KB",
+    "nameRu": "Краби",
+    "meanLevelM": 2.3248,
+    "refMinM": 0.7,
+    "refMaxM": 3.9,
+    "regime": "semidiurnal",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.90982,
+        "phaseLagDeg": 107.2305
+      },
+      "S2": {
+        "amplitudeM": 0.47797,
+        "phaseLagDeg": 146.9569
+      },
+      "N2": {
+        "amplitudeM": 0.16203,
+        "phaseLagDeg": 104.7407
+      },
+      "K2": {
+        "amplitudeM": 0.13367,
+        "phaseLagDeg": 141.3201
+      },
+      "K1": {
+        "amplitudeM": 0.14574,
+        "phaseLagDeg": 231.5771
+      },
+      "O1": {
+        "amplitudeM": 0.04782,
+        "phaseLagDeg": 207.3811
+      },
+      "P1": {
+        "amplitudeM": 0.03529,
+        "phaseLagDeg": 243.2637
+      },
+      "Q1": {
+        "amplitudeM": 0.00531,
+        "phaseLagDeg": 150.7398
+      }
+    },
+    "seasonal": [
+      -0.101965,
+      -0.050027,
+      -0.00991,
+      -0.098816
+    ],
+    "validationMaeM": 0.075,
+    "validationP90M": 0.1535
+  },
+  "samui": {
+    "id": "samui",
+    "code": "SM",
+    "nameRu": "Самуи",
+    "meanLevelM": 1.7148,
+    "refMinM": 0.8,
+    "refMaxM": 2.8,
+    "regime": "diurnal_mixed",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.16226,
+        "phaseLagDeg": 107.8534
+      },
+      "S2": {
+        "amplitudeM": 0.08529,
+        "phaseLagDeg": 181.6231
+      },
+      "N2": {
+        "amplitudeM": 0.02704,
+        "phaseLagDeg": 72.17
+      },
+      "K2": {
+        "amplitudeM": 0.03377,
+        "phaseLagDeg": 177.1955
+      },
+      "K1": {
+        "amplitudeM": 0.36498,
+        "phaseLagDeg": 71.2892
+      },
+      "O1": {
+        "amplitudeM": 0.25623,
+        "phaseLagDeg": 29.0767
+      },
+      "P1": {
+        "amplitudeM": 0.11518,
+        "phaseLagDeg": 66.0991
+      },
+      "Q1": {
+        "amplitudeM": 0.04905,
+        "phaseLagDeg": 14.0397
+      }
+    },
+    "seasonal": [
+      0.238443,
+      0.00012,
+      -0.010138,
+      -0.071252
+    ],
+    "validationMaeM": 0.0403,
+    "validationP90M": 0.0828
+  },
+  "songkhla": {
+    "id": "songkhla",
+    "code": "SK",
+    "nameRu": "Сонгкхла",
+    "meanLevelM": 1.2122,
+    "refMinM": 0.6,
+    "refMaxM": 1.7,
+    "regime": "diurnal_mixed",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.15677,
+        "phaseLagDeg": 72.2692
+      },
+      "S2": {
+        "amplitudeM": 0.05364,
+        "phaseLagDeg": 108.7487
+      },
+      "N2": {
+        "amplitudeM": 0.03204,
+        "phaseLagDeg": 46.2182
+      },
+      "K2": {
+        "amplitudeM": 0.01894,
+        "phaseLagDeg": 109.5481
+      },
+      "K1": {
+        "amplitudeM": 0.05868,
+        "phaseLagDeg": 159.9805
+      },
+      "O1": {
+        "amplitudeM": 0.04975,
+        "phaseLagDeg": 82.2234
+      },
+      "P1": {
+        "amplitudeM": 0.015,
+        "phaseLagDeg": 154.4996
+      },
+      "Q1": {
+        "amplitudeM": 0.01052,
+        "phaseLagDeg": 44.5377
+      }
+    },
+    "seasonal": [
+      0.258423,
+      0.012496,
+      0.032686,
+      -0.049065
+    ],
+    "validationMaeM": 0.0425,
+    "validationP90M": 0.0857
+  },
+  "huahin": {
+    "id": "huahin",
+    "code": "HH",
+    "nameRu": "Хуахин",
+    "meanLevelM": 1.7868,
+    "refMinM": 0.1,
+    "refMaxM": 3.0204999999999926,
+    "regime": "diurnal_mixed",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.35587,
+        "phaseLagDeg": 295.2038
+      },
+      "S2": {
+        "amplitudeM": 0.15672,
+        "phaseLagDeg": 2.0539
+      },
+      "N2": {
+        "amplitudeM": 0.05102,
+        "phaseLagDeg": 265.5438
+      },
+      "K2": {
+        "amplitudeM": 0.07159,
+        "phaseLagDeg": 343.5355
+      },
+      "K1": {
+        "amplitudeM": 0.61535,
+        "phaseLagDeg": 59.7915
+      },
+      "O1": {
+        "amplitudeM": 0.39754,
+        "phaseLagDeg": 19.3821
+      },
+      "P1": {
+        "amplitudeM": 0.1915,
+        "phaseLagDeg": 59.2585
+      },
+      "Q1": {
+        "amplitudeM": 0.07718,
+        "phaseLagDeg": 2.2428
+      }
+    },
+    "seasonal": [
+      0.222562,
+      0.028596,
+      -0.047777,
+      -0.052518
+    ],
+    "validationMaeM": 0.0717,
+    "validationP90M": 0.1506
+  },
+  "kolak": {
+    "id": "kolak",
+    "code": "KL",
+    "nameRu": "Ко Лак, Прачуап",
+    "meanLevelM": 1.6443,
+    "refMinM": 0.4,
+    "refMaxM": 2.8,
+    "regime": "diurnal_mixed",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.06212,
+        "phaseLagDeg": 290.6784
+      },
+      "S2": {
+        "amplitudeM": 0.01534,
+        "phaseLagDeg": 333.9718
+      },
+      "N2": {
+        "amplitudeM": 0.01409,
+        "phaseLagDeg": 273.3117
+      },
+      "K2": {
+        "amplitudeM": 0.00652,
+        "phaseLagDeg": 328.3013
+      },
+      "K1": {
+        "amplitudeM": 0.5018,
+        "phaseLagDeg": 61.3807
+      },
+      "O1": {
+        "amplitudeM": 0.33421,
+        "phaseLagDeg": 19.3727
+      },
+      "P1": {
+        "amplitudeM": 0.15015,
+        "phaseLagDeg": 62.1869
+      },
+      "Q1": {
+        "amplitudeM": 0.06394,
+        "phaseLagDeg": 4.945
+      }
+    },
+    "seasonal": [
+      0.2075,
+      0.066615,
+      -0.044589,
+      -0.002262
+    ],
+    "validationMaeM": 0.0459,
+    "validationP90M": 0.0942
+  },
+  "rayong_chang": {
+    "id": "rayong_chang",
+    "code": "PR",
+    "nameRu": "Районг",
+    "meanLevelM": 1.7156,
+    "refMinM": 0.5,
+    "refMaxM": 2.9,
+    "regime": "diurnal_mixed",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.14582,
+        "phaseLagDeg": 252.3014
+      },
+      "S2": {
+        "amplitudeM": 0.06298,
+        "phaseLagDeg": 305.883
+      },
+      "N2": {
+        "amplitudeM": 0.02381,
+        "phaseLagDeg": 215.8689
+      },
+      "K2": {
+        "amplitudeM": 0.02513,
+        "phaseLagDeg": 292.48
+      },
+      "K1": {
+        "amplitudeM": 0.50623,
+        "phaseLagDeg": 51.5279
+      },
+      "O1": {
+        "amplitudeM": 0.34527,
+        "phaseLagDeg": 11.7295
+      },
+      "P1": {
+        "amplitudeM": 0.14845,
+        "phaseLagDeg": 52.4581
+      },
+      "Q1": {
+        "amplitudeM": 0.06613,
+        "phaseLagDeg": 354.8691
+      }
+    },
+    "seasonal": [
+      0.194244,
+      -0.013904,
+      0.017001,
+      -0.057496
+    ],
+    "validationMaeM": 0.0529,
+    "validationP90M": 0.1072
+  },
+  "chang": {
+    "id": "chang",
+    "code": "LG",
+    "nameRu": "Лаем Нгоп",
+    "meanLevelM": 1.7145,
+    "refMinM": 0.5,
+    "refMaxM": 2.7,
+    "regime": "diurnal_mixed",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.10974,
+        "phaseLagDeg": 188.9555
+      },
+      "S2": {
+        "amplitudeM": 0.06119,
+        "phaseLagDeg": 237.8966
+      },
+      "N2": {
+        "amplitudeM": 0.01998,
+        "phaseLagDeg": 166.836
+      },
+      "K2": {
+        "amplitudeM": 0.01848,
+        "phaseLagDeg": 218.2682
+      },
+      "K1": {
+        "amplitudeM": 0.44735,
+        "phaseLagDeg": 46.9533
+      },
+      "O1": {
+        "amplitudeM": 0.30558,
+        "phaseLagDeg": 6.588
+      },
+      "P1": {
+        "amplitudeM": 0.129,
+        "phaseLagDeg": 46.4925
+      },
+      "Q1": {
+        "amplitudeM": 0.05699,
+        "phaseLagDeg": 351.4845
+      }
+    },
+    "seasonal": [
+      0.210067,
+      -0.037474,
+      -0.020658,
+      0.004004
+    ],
+    "validationMaeM": 0.0439,
+    "validationP90M": 0.0903
+  },
+  "sattahip": {
+    "id": "sattahip",
+    "code": "SH",
+    "nameRu": "Саттахип",
+    "meanLevelM": 2.1252,
+    "refMinM": 0.6,
+    "refMaxM": 3.3204999999999925,
+    "regime": "diurnal_mixed",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.26034,
+        "phaseLagDeg": 278.7079
+      },
+      "S2": {
+        "amplitudeM": 0.12062,
+        "phaseLagDeg": 341.7648
+      },
+      "N2": {
+        "amplitudeM": 0.04121,
+        "phaseLagDeg": 264.3781
+      },
+      "K2": {
+        "amplitudeM": 0.04906,
+        "phaseLagDeg": 320.2494
+      },
+      "K1": {
+        "amplitudeM": 0.58761,
+        "phaseLagDeg": 56.3082
+      },
+      "O1": {
+        "amplitudeM": 0.39364,
+        "phaseLagDeg": 14.8833
+      },
+      "P1": {
+        "amplitudeM": 0.17578,
+        "phaseLagDeg": 57.8768
+      },
+      "Q1": {
+        "amplitudeM": 0.07675,
+        "phaseLagDeg": 356.5097
+      }
+    },
+    "seasonal": [
+      0.19109,
+      -0.003342,
+      0.012624,
+      -0.038686
+    ],
+    "validationMaeM": 0.0578,
+    "validationP90M": 0.1185
+  },
+  "tao": {
+    "id": "tao",
+    "code": "MP",
+    "nameRu": "Ко Маттапхон",
+    "meanLevelM": 1.6571,
+    "refMinM": 0.6,
+    "refMaxM": 3.0,
+    "regime": "diurnal_mixed",
+    "harmonics": {
+      "M2": {
+        "amplitudeM": 0.10312,
+        "phaseLagDeg": 109.8955
+      },
+      "S2": {
+        "amplitudeM": 0.07378,
+        "phaseLagDeg": 179.8671
+      },
+      "N2": {
+        "amplitudeM": 0.01415,
+        "phaseLagDeg": 65.5528
+      },
+      "K2": {
+        "amplitudeM": 0.02626,
+        "phaseLagDeg": 168.7973
+      },
+      "K1": {
+        "amplitudeM": 0.45341,
+        "phaseLagDeg": 65.4766
+      },
+      "O1": {
+        "amplitudeM": 0.3051,
+        "phaseLagDeg": 22.6771
+      },
+      "P1": {
+        "amplitudeM": 0.13614,
+        "phaseLagDeg": 66.0123
+      },
+      "Q1": {
+        "amplitudeM": 0.05825,
+        "phaseLagDeg": 6.6384
+      }
+    },
+    "seasonal": [
+      0.306185,
+      -0.005896,
+      0.029304,
+      -0.047199
+    ],
+    "validationMaeM": 0.0457,
+    "validationP90M": 0.0939
+  }
+}

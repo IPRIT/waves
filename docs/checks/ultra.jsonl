@@ -1,0 +1,6 @@
+{"item":"normal","fps":"119.00","p95":"9.9","draw":87,"tris":1816695,"px":1376,"mode":"ultra","hz":120}
+{"item":"motion","fps":"119.74","p95":"10.0","draw":49,"tris":1224337,"px":1376,"mode":"ultra","hz":120}
+{"item":"high","fps":"77.78","p95":"17.2","draw":52,"tris":1363769,"px":3010,"mode":"high","hz":120}
+{"item":"ultra","fps":"60.21","p95":"18.4","draw":52,"tris":1544421,"px":3440,"mode":"ultra","hz":120}
+{"item":"normal","fps":"60.67","p95":"18.0","draw":52,"tris":1515609,"px":3440,"mode":"ultra","hz":120}
+{"item":"motion","fps":"61.00","p95":"18.2","draw":59,"tris":1654589,"px":3440,"mode":"ultra","hz":120}

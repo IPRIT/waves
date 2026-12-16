@@ -1,0 +1,164 @@
+{
+  "site": "Benoa, Bali",
+  "station": 163,
+  "model": "bali_south",
+  "units": "metres",
+  "source": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_fast.csv?time,sea_level,station_name,uhslc_id&uhslc_id=163&time%3E=2024-01-01T00:00:00Z&time%3C2026-01-01T00:00:00Z",
+  "sha256": "67ff13c9be8f0598458436a8a55f6dbfa0aab2b328214c6dec52792bdfe1d823",
+  "trainingHours": 7964,
+  "datumOffsetM": -0.63585,
+  "testYear": 2025,
+  "coverage": 0.98162,
+  "raw": {
+    "hours": 8599,
+    "mae": 0.5063,
+    "bias": 0.5063,
+    "rmse": 0.51724,
+    "p90": 0.64371
+  },
+  "adjusted": {
+    "hours": 8599,
+    "mae": 0.1389,
+    "bias": -0.12956,
+    "rmse": 0.1673,
+    "p90": 0.27014
+  },
+  "identicalHours": {
+    "adjusted": {
+      "hours": 8461,
+      "mae": 0.13881,
+      "bias": -0.12943,
+      "rmse": 0.16721,
+      "p90": 0.27013
+    },
+    "persistence25h": {
+      "hours": 8461,
+      "mae": 0.1387,
+      "bias": 0.00036,
+      "rmse": 0.16577,
+      "p90": 0.266
+    }
+  },
+  "byMonth": {
+    "2025-01": {
+      "hours": 725,
+      "mae": 0.19301,
+      "bias": -0.19252,
+      "rmse": 0.20652,
+      "p90": 0.28153
+    },
+    "2025-02": {
+      "hours": 656,
+      "mae": 0.16791,
+      "bias": -0.1543,
+      "rmse": 0.21043,
+      "p90": 0.33949
+    },
+    "2025-03": {
+      "hours": 732,
+      "mae": 0.14068,
+      "bias": -0.11822,
+      "rmse": 0.1682,
+      "p90": 0.26221
+    },
+    "2025-04": {
+      "hours": 714,
+      "mae": 0.10426,
+      "bias": -0.09798,
+      "rmse": 0.12324,
+      "p90": 0.19342
+    },
+    "2025-05": {
+      "hours": 742,
+      "mae": 0.09757,
+      "bias": -0.09032,
+      "rmse": 0.12856,
+      "p90": 0.22053
+    },
+    "2025-06": {
+      "hours": 717,
+      "mae": 0.0967,
+      "bias": -0.08439,
+      "rmse": 0.12369,
+      "p90": 0.21573
+    },
+    "2025-07": {
+      "hours": 717,
+      "mae": 0.07059,
+      "bias": -0.03677,
+      "rmse": 0.09187,
+      "p90": 0.15986
+    },
+    "2025-08": {
+      "hours": 726,
+      "mae": 0.16109,
+      "bias": -0.15523,
+      "rmse": 0.17841,
+      "p90": 0.26143
+    },
+    "2025-09": {
+      "hours": 713,
+      "mae": 0.14112,
+      "bias": -0.14058,
+      "rmse": 0.15883,
+      "p90": 0.24199
+    },
+    "2025-10": {
+      "hours": 733,
+      "mae": 0.11004,
+      "bias": -0.10119,
+      "rmse": 0.13278,
+      "p90": 0.2168
+    },
+    "2025-11": {
+      "hours": 697,
+      "mae": 0.24666,
+      "bias": -0.24666,
+      "rmse": 0.25469,
+      "p90": 0.32708
+    },
+    "2025-12": {
+      "hours": 727,
+      "mae": 0.14367,
+      "bias": -0.14282,
+      "rmse": 0.1685,
+      "p90": 0.26623
+    }
+  },
+  "followup": {
+    "source": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_fast.csv?time,sea_level,station_name,uhslc_id&uhslc_id=163&time%3E=2026-01-01T00:00:00Z&time%3C2026-12-01T00:00:00Z",
+    "sha256": "7cc01cbcd6a2e65c9856cb7ad7be8a41d0461be2f7f01cde778c460f55e4f05f",
+    "firstHourUtc": "2026-01-01T00:00:00.000Z",
+    "lastHourUtc": "2026-10-31T23:00:00.000Z",
+    "raw": {
+      "hours": 7087,
+      "mae": 0.63057,
+      "bias": 0.63057,
+      "rmse": 0.64144,
+      "p90": 0.77179
+    },
+    "adjusted": {
+      "hours": 7087,
+      "mae": 0.09468,
+      "bias": -0.00528,
+      "rmse": 0.11766,
+      "p90": 0.19247
+    },
+    "identicalHours": {
+      "adjusted": {
+        "hours": 6915,
+        "mae": 0.09449,
+        "bias": -0.00373,
+        "rmse": 0.11746,
+        "p90": 0.19178
+      },
+      "persistence25h": {
+        "hours": 6915,
+        "mae": 0.14436,
+        "bias": 0.00142,
+        "rmse": 0.17138,
+        "p90": 0.273
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Waveorbis — Прогноз волн в Таиланде и на Бали",
+  "short_name": "Waveorbis",
+  "description": "Спектральная физика волн, байесовская калибровка по факту на пляже и 3D-океан для пляжей Таиланда и Бали.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#040914",
+  "theme_color": "#040914",
+  "lang": "ru",
+  "categories": ["weather", "sports", "travel"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

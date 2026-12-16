@@ -1,0 +1,7 @@
+{
+  "source": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,uhslc_id&uhslc_id=163&time%3E=2015-01-01T00:00:00Z&time%3C2025-01-01T00:00:00Z",
+  "sha256": "6d2f51a6bd70126ff6b931d749a1fd51a1cab1f1abaaecfa56487088349866b6",
+  "readings": 70021,
+  "endExclusive": "2025-01-01T00:00:00+08:00",
+  "gaugeMeanM": 0.974346
+}

@@ -1,0 +1,131 @@
+{
+  "quality": [
+    {
+      "w": 2723,
+      "h": 1758,
+      "tier": "high",
+      "quads": 63996,
+      "dpr": 1.75
+    },
+    {
+      "w": 3112,
+      "h": 2010,
+      "tier": "ultra",
+      "quads": 101956,
+      "dpr": 2
+    },
+    {
+      "w": 2723,
+      "h": 1758,
+      "tier": "high",
+      "quads": 63996,
+      "dpr": 1.75
+    },
+    {
+      "w": 3112,
+      "h": 2010,
+      "tier": "ultra",
+      "quads": 101956,
+      "dpr": 2
+    },
+    {
+      "w": 1089,
+      "h": 703,
+      "tier": "auto",
+      "quads": 101956,
+      "dpr": 0.7
+    }
+  ],
+  "emptyBeach": [
+    {
+      "height": 0.7,
+      "models": 0,
+      "follow": false
+    },
+    {
+      "height": 1,
+      "models": 0,
+      "follow": false
+    },
+    {
+      "height": 1.01,
+      "models": 0,
+      "follow": false
+    },
+    {
+      "height": 1.6,
+      "models": 0,
+      "follow": false
+    },
+    {
+      "height": 1,
+      "models": 0,
+      "follow": false
+    },
+    {
+      "height": 0.95,
+      "models": 0,
+      "follow": false
+    },
+    {
+      "height": 3.8,
+      "models": 0,
+      "follow": false
+    },
+    {
+      "height": 0.7,
+      "models": 0,
+      "follow": false
+    }
+  ],
+  "flightLayouts": [
+    {
+      "width": 320,
+      "height": 568,
+      "overlaps": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overlaps": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "overlaps": []
+    },
+    {
+      "width": 640,
+      "height": 360,
+      "overlaps": []
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "overlaps": []
+    },
+    {
+      "width": 780,
+      "height": 1024,
+      "overlaps": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overlaps": []
+    },
+    {
+      "width": 1556,
+      "height": 1005,
+      "overlaps": []
+    }
+  ],
+  "geolocation": [
+    2,
+    3,
+    1,
+    0,
+    "manual"
+  ],
+  "errors": []
+}
